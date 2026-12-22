@@ -130,10 +130,85 @@ def scrape(html,now):
   if prior is None or (bool(p['old']),bool(p['image']))>(bool(prior['old']),bool(prior['image'])):found[p['id']]=p
  return list(found.values()),until
 
+def inventory(html, parsed_offers):
+    """Phase 1: inventory every linked product and unlinked offer image.
+
+    This is an audit, not an additional price parser. Unrecognized cards are
+    recorded for later inspection without putting uncertain prices on the site.
+    """
+    soup=BeautifulSoup(html,'html.parser')
+    recognized={p['url'].split('?')[0] for p in parsed_offers}
+    candidates={}
+
+    def category_for(node):
+        # Find nearest preceding section heading, with a bounded traversal.
+        for heading in node.find_all_previous(['h2','h3'],limit=12):
+            text=heading.get_text(' ',strip=True)
+            if text and len(text)<90:return text
+        return 'Onbekend'
+
+    def tile(node):
+        current=node
+        for _ in range(5):
+            parent=current.parent
+            if parent is None or len(parent.get_text(' ',strip=True))>550:break
+            current=parent
+        return current
+
+    for a in soup.select('a[href*="/boodschappen/"]'):
+        url=urljoin(BASE,a.get('href','')).split('?')[0]
+        card=tile(a)
+        name=clean(' '.join(a.stripped_strings))
+        img=a.find('img') or card.find('img')
+        if not name and img:name=clean(img.get('alt',''))
+        if not name:continue
+        candidates[url]={
+            'key':url,'name':name[:160],'category':category_for(card),
+            'hasProductLink':True,'url':url,'image':image(img),
+            'recognized':url in recognized,
+            'reason':None if url in recognized else 'Prijs of actievoorwaarden niet betrouwbaar herkend',
+            'sample':card.get_text(' ',strip=True)[:250]
+        }
+
+    # Offer images without a product URL are often grouped or promotional deals.
+    for img in soup.find_all('img'):
+        src=image(img)
+        if not src or not re.search(r'offers(?:%2f|/)',src,re.I):continue
+        if img.find_parent('a',href=re.compile('/boodschappen/')):continue
+        card=tile(img)
+        text=card.get_text(' ',strip=True)
+        name=clean(img.get('alt','')) or clean(text[:100])
+        if not name and not text:continue
+        key='unlinked:'+src.split('?')[0]
+        if key in candidates:continue
+        candidates[key]={
+            'key':key,'name':name[:160],'category':category_for(card),
+            'hasProductLink':False,'url':None,'image':src,
+            'recognized':False,'reason':'Actie zonder productlink; prijs nog niet gevalideerd',
+            'sample':text[:250]
+        }
+
+    categories={}
+    for item in candidates.values():
+        cat=item['category']
+        counts=categories.setdefault(cat,{'found':0,'recognized':0,'unrecognized':0})
+        counts['found']+=1
+        counts['recognized' if item['recognized'] else 'unrecognized']+=1
+    all_items=list(candidates.values())
+    return {
+        'candidateCount':len(all_items),
+        'recognizedCount':sum(x['recognized'] for x in all_items),
+        'unrecognizedCount':sum(not x['recognized'] for x in all_items),
+        'unlinkedCount':sum(not x['hasProductLink'] for x in all_items),
+        'byCategory':categories,
+        'unrecognized':[x for x in all_items if not x['recognized']]
+    }
+
+
 def main():
  now=dt.datetime.now(dt.timezone.utc)
  session=requests.Session();session.headers.update({'User-Agent':'Mozilla/5.0'})
- offers={};status={};periods={}
+ offers={};status={};periods={};audit=None
  for url in PAGES:
   try:
    r=session.get(url,timeout=30);r.raise_for_status()
@@ -142,11 +217,13 @@ def main():
    if url!=PAGES[0]:
     status[url]='Pagina gecontroleerd; toekomstige acties niet toegevoegd ('+str(len(items))+')'
     continue
+   audit=inventory(r.text,items)
    for p in items:offers[p['id']]=p
    periods[url]=until
    status[url]=f'{len(items)} aanbiedingen herkend; einddatum {until or "onbekend"}'
   except requests.RequestException as e:status[url]='Ophalen mislukt: '+type(e).__name__
- data={'updatedAt':now.isoformat(),'offers':list(offers.values()),'sources':{'Dirk':PAGES[0]},'status':{'Dirk':status.get(PAGES[0],'Niet gecontroleerd'),'details':status},'note':'Aanbiedingen zonder oude prijs hebben old=null. Geldigheid alleen indien herkenbaar op bronpagina; controleer prijzen bij Dirk.'}
+ data={'updatedAt':now.isoformat(),'offers':list(offers.values()),'sources':{'Dirk':PAGES[0]},'audit':audit,'status':{'Dirk':status.get(PAGES[0],'Niet gecontroleerd'),'details':status},'note':'Aanbiedingen zonder oude prijs hebben old=null. Geldigheid alleen indien herkenbaar op bronpagina; controleer prijzen bij Dirk.'}
  OUT.write_text(json.dumps(data,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
  print(data['status']['Dirk'])
+ if audit:print('INVENTARISATIE:',audit['candidateCount'],'kandidaten,',audit['unrecognizedCount'],'nog niet herkend,',audit['unlinkedCount'],'zonder productlink')
 if __name__=='__main__':main()

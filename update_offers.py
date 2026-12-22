@@ -1,175 +1,121 @@
-"""Dirk aanbiedingen naar offers.json. Geen korting zonder aantoonbare oude prijs."""
+"""Dirk weekaanbiedingen: productkaarten, actieprijzen, beelden en geldigheid.
+
+Bron is de publieke aanbiedingenpagina. Onzekere prijzen blijven ongepubliceerd.
+"""
 import datetime as dt
 import json
 import re
 from pathlib import Path
 from urllib.parse import urljoin
-
 import requests
 from bs4 import BeautifulSoup
 
-DIRK = 'https://www.dirk.nl/aanbiedingen'
-OUTPUT = Path(__file__).with_name('offers.json')
+BASE='https://www.dirk.nl'
+PAGES=[BASE+'/aanbiedingen',BASE+'/aanbiedingen/vanaf-woensdag',BASE+'/aanbiedingen/vanaf-zondag']
+OUT=Path(__file__).with_name('offers.json')
+MONTHS={'januari':1,'februari':2,'maart':3,'april':4,'mei':5,'juni':6,'juli':7,'augustus':8,'september':9,'oktober':10,'november':11,'december':12}
+ACTION=re.compile(r'\b(?:actie|aanbieding|feestprijs|stuntprijs|extreem goedkoop|korting|gratis|voor|van|weekend|op=op|kanskoop|per stuk|per kilo)\b',re.I)
+OLDNEW=re.compile(r'\bvan\s+(\d{1,3}[.,]\d{2})(?:\s*-\s*\d{1,3}[.,]\d{2})?\s+(\d{1,3})\s+(\d{2})\b',re.I)
+PRICETOKEN=re.compile(r'(?<!\d)(\d{1,3})\s+(\d{2})(?!\d)')
 
+def money(value):
+ try:
+  n=float(str(value).replace(',','.'))
+  return round(n,2) if 0<n<10000 else None
+ except (ValueError,TypeError):return None
 
-def euro(value):
-    if value is None or isinstance(value, bool):
-        return None
-    try:
-        value = str(value).replace('€', '').strip().replace(',', '.')
-        result = float(value)
-        return round(result, 2) if 0 < result < 10000 else None
-    except (ValueError, TypeError):
-        return None
+def clean(s):
+ s=re.sub(r'\s+',' ',str(s or '')).strip()
+ s=re.sub(r'^foto\s+van\s+','',s,flags=re.I)
+ s=re.split(r'\bvan\s+\d+[.,]\d{2}\b',s,maxsplit=1,flags=re.I)[0]
+ return s.strip()
 
+def image(img):
+ if not img:return None
+ if isinstance(img,dict):return image(img.get('url') or img.get('contentUrl'))
+ if isinstance(img,list):return next((v for x in img if (v:=image(x))),None)
+ if hasattr(img,'get'):
+  raw=img.get('data-src') or img.get('src') or img.get('data-original')
+  if not raw and img.get('srcset'):raw=img['srcset'].split(',')[0].strip().split(' ')[0]
+ else:raw=img
+ if not isinstance(raw,str) or not raw.strip() or raw.startswith('data:'):return None
+ url=urljoin(BASE,raw.strip())
+ return url if url.startswith('https://') else None
 
-def graph_nodes(value):
-    if isinstance(value, list):
-        for item in value:
-            yield from graph_nodes(item)
-    elif isinstance(value, dict):
-        yield value
-        for field in ('@graph', 'itemListElement', 'item', 'mainEntity'):
-            if field in value:
-                yield from graph_nodes(value[field])
+def date_from_text(text,now):
+ # Dates shown on Dirk's offer page e.g. 'tot en met za 26 december'.
+ m=re.search(r'(?:tot\s+en\s+met|t/m)\s+(?:(?:ma|di|wo|do|vr|za|zo)(?:ndag)?\s+)?(\d{1,2})\s+('+ '|'.join(MONTHS)+r')(?:\s+(20\d{2}))?',text,re.I)
+ if not m:return None
+ day=int(m[1]);month=MONTHS[m[2].lower()];year=int(m[3]) if m[3] else now.year
+ try:date=dt.date(year,month,day)
+ except ValueError:return None
+ if not m[3] and date<now-dt.timedelta(days=60):date=dt.date(year+1,month,day)
+ return date.isoformat()
 
+def card_offer(a,valid_until):
+ href=a.get('href','')
+ if '/boodschappen/' not in href:return None
+ url=urljoin(BASE,href)
+ # Restrict the text to a product tile; don't mix neighboring products.
+ card=a
+ for _ in range(5):
+  parent=card.parent
+  if parent is None or len(parent.get_text(' ',strip=True))>500:break
+  card=parent
+ text=' '.join(card.stripped_strings)
+ if not text:return None
+ name=clean(' '.join(a.stripped_strings))
+ img=a.find('img') or card.find('img')
+ if not name and img:name=clean(img.get('alt',''))
+ # Remove trailing prices/offer labels from the product title.
+ name=re.split(r'\b(?:actie|van\s+\d+[.,]\d{2}|voeg toe)\b',name,maxsplit=1,flags=re.I)[0].strip()
+ if not 3<=len(name)<=150:return None
+ m=OLDNEW.search(text)
+ old=money(m[1]) if m else None
+ price=money(m[2]+'.'+m[3]) if m else None
+ if not price:
+  # Single price accepted only when the card explicitly signals an action.
+  if not ACTION.search(text):return None
+  tokens=PRICETOKEN.findall(text)
+  if not tokens:return None
+  price=money(tokens[-1][0]+'.'+tokens[-1][1])
+ if not price:return None
+ if old is not None and old<=price:old=None
+ size=re.search(r'\b\d+(?:[.,]\d+)?\s*(?:gram|kg|g|ml|liter|stuks|cl)\b',text,re.I)
+ deal='Actieprijs' if old else 'Aanbieding, normale prijs niet vermeld'
+ if re.search(r'\d\s*\+\s*\d\s*gratis',text,re.I):deal=re.search(r'\d\s*\+\s*\d\s*gratis',text,re.I)[0]
+ return {'id':url,'name':name,'brand':'','size':size[0] if size else '', 'store':'Dirk','cat':'Overig','price':price,'old':old,'image':image(img),'url':url,'deal':deal,'validFrom':None,'validUntil':valid_until}
 
-def clean_name(value):
-    name = re.sub(r'\s+', ' ', str(value or '')).strip()
-    name = re.sub(r'^(?:foto\s+van\s+)+', '', name, flags=re.I)
-    name = re.split(r'\bvan\s+\d{1,3}[.,]\d{2}\b', name, maxsplit=1, flags=re.I)[0].strip()
-    return name
-
-
-def image_url(value):
-    if isinstance(value, list):
-        value = next((v for v in value if isinstance(v, str)), '')
-    if isinstance(value, dict):
-        value = value.get('url') or value.get('contentUrl')
-    if not isinstance(value, str) or not value.strip():
-        return None
-    url = urljoin(DIRK, value.strip())
-    return url if url.startswith('https://') else None
-
-
-def add_unique(result, offer):
-    # Product page URL is more reliable than text when deduplicating.
-    url = offer['url'].split('?', 1)[0].rstrip('/')
-    key = url if '/boodschappen/' in url else clean_name(offer['name']).casefold()
-    old = result.get(key)
-    if not old or (offer.get('image') and not old.get('image')):
-        result[key] = offer
-
-
-def parse_dirk(html):
-    soup = BeautifulSoup(html, 'html.parser')
-    offers = {}
-    product_prices = 0
-
-    # JSON-LD: alleen een echte aanbieding als expliciet een referentieprijs bestaat.
-    for script in soup.select('script[type="application/ld+json"]'):
-        try:
-            document = json.loads(script.string or script.get_text())
-        except (ValueError, TypeError):
-            continue
-        for product in graph_nodes(document):
-            types = product.get('@type', [])
-            if isinstance(types, str):
-                types = [types]
-            if 'Product' not in types:
-                continue
-            name = clean_name(product.get('name', ''))
-            if not name:
-                continue
-            entries = product.get('offers') or []
-            if isinstance(entries, dict):
-                entries = [entries]
-            for entry in entries:
-                if not isinstance(entry, dict):
-                    continue
-                price = euro(entry.get('price'))
-                if price is None:
-                    continue
-                product_prices += 1
-                old = None
-                for field in ('highPrice', 'listPrice', 'originalPrice', 'regularPrice', 'wasPrice'):
-                    old = euro(entry.get(field))
-                    if old and old > price:
-                        break
-                    old = None
-                for spec in entry.get('priceSpecification', []) if isinstance(entry.get('priceSpecification'), list) else [entry.get('priceSpecification')]:
-                    if isinstance(spec, dict):
-                        candidate = euro(spec.get('price'))
-                        if candidate and candidate > price:
-                            old = candidate
-                if not old:
-                    continue
-                until = entry.get('priceValidUntil')
-                if until:
-                    try:
-                        if dt.date.fromisoformat(str(until)[:10]) < dt.date.today():
-                            continue
-                    except ValueError:
-                        continue
-                url = urljoin(DIRK, str(product.get('url') or entry.get('url') or DIRK))
-                add_unique(offers, make_offer(name, price, old, url, until, image_url(product.get('image'))))
-
-    # Alternatief: herken oude/nieuwe prijs binnen dezelfde Dirk-productkaart.
-    for anchor in soup.select('a[href*="/boodschappen/"]'):
-        url = urljoin(DIRK, anchor.get('href', ''))
-        card = anchor
-        for _ in range(4):
-            parent = card.parent
-            if parent is None or len(parent.get_text(' ', strip=True)) > 450:
-                break
-            card = parent
-        text = ' '.join(card.stripped_strings)
-        match = re.search(r'\bvan\s+(\d{1,3}[.,]\d{2})\s+(\d{1,3})\s+(\d{2})\b', text, re.I)
-        if not match:
-            continue
-        old = euro(match.group(1))
-        price = euro(match.group(2) + '.' + match.group(3))
-        name = ' '.join(anchor.stripped_strings).strip()
-        if not name:
-            image = anchor.find('img')
-            name = image.get('alt', '').strip() if image else ''
-        name = clean_name(name)
-        if not (3 <= len(name) <= 140 and price and old and old > price):
-            continue
-        img = anchor.find('img') or card.find('img')
-        src = None
-        if img:
-            src = img.get('data-src') or img.get('src') or img.get('data-original')
-            if not src and img.get('srcset'):
-                src = img['srcset'].split(',')[0].strip().split(' ')[0]
-        add_unique(offers, make_offer(name, price, old, url, image=image_url(src)))
-
-    return list(offers.values()), product_prices
-
-
-def make_offer(name, price, old, url, until=None, image=None):
-    return {
-        'id': url + '|' + name, 'name': name, 'brand': '', 'size': '',
-        'store': 'Dirk', 'cat': 'Overig', 'category': 'Overig',
-        'price': price, 'old': old, 'icon': '🛒', 'url': url,
-        'image': image, 'validUntil': until, 'deal': 'Controleer actievoorwaarden bij Dirk'
-    }
-
+def scrape(html,now):
+ soup=BeautifulSoup(html,'html.parser')
+ heading=' '.join(soup.stripped_strings)[:800]
+ until=date_from_text(heading,now)
+ found={}
+ for a in soup.select('a[href*="/boodschappen/"]'):
+  p=card_offer(a,until)
+  if not p:continue
+  # Prefer entries with old price or image when the same product occurs twice.
+  prior=found.get(p['id'])
+  if prior is None or (bool(p['old']),bool(p['image']))>(bool(prior['old']),bool(prior['image'])):found[p['id']]=p
+ return list(found.values()),until
 
 def main():
-    now = dt.datetime.now(dt.timezone.utc).isoformat()
-    data = {'updatedAt': now, 'offers': [], 'sources': {'Dirk': DIRK}, 'status': {}, 'note': 'Alleen aanbiedingen met herkenbare oude en nieuwe prijs. Controleer geldigheid bij Dirk.'}
-    try:
-        response = requests.get(DIRK, timeout=30, headers={'User-Agent': 'Mozilla/5.0 (compatible; boodschappen-dashboard/1.0)'})
-        response.raise_for_status()
-        offers, prices = parse_dirk(response.text)
-        data['offers'] = offers
-        data['status']['Dirk'] = f'{len(offers)} aanbiedingen herkend; {prices} JSON-LD productprijzen bekeken'
-    except requests.RequestException as error:
-        data['status']['Dirk'] = f'Ophalen mislukt: {type(error).__name__}: {error}'
-    OUTPUT.write_text(json.dumps(data, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
-    print(data['status']['Dirk'])
-
-
-if __name__ == '__main__':
-    main()
+ now=dt.datetime.now(dt.timezone.utc)
+ session=requests.Session();session.headers.update({'User-Agent':'Mozilla/5.0'})
+ offers={};status={};periods={}
+ for url in PAGES:
+  try:
+   r=session.get(url,timeout=30);r.raise_for_status()
+   items,until=scrape(r.text,now.date())
+   # Avoid mixing future offers into current results.
+   if url!=PAGES[0]:
+    status[url]='Pagina gecontroleerd; toekomstige acties niet toegevoegd ('+str(len(items))+')'
+    continue
+   for p in items:offers[p['id']]=p
+   periods[url]=until
+   status[url]=f'{len(items)} aanbiedingen herkend; einddatum {until or "onbekend"}'
+  except requests.RequestException as e:status[url]='Ophalen mislukt: '+type(e).__name__
+ data={'updatedAt':now.isoformat(),'offers':list(offers.values()),'sources':{'Dirk':PAGES[0]},'status':{'Dirk':status.get(PAGES[0],'Niet gecontroleerd'),'details':status},'note':'Aanbiedingen zonder oude prijs hebben old=null. Geldigheid alleen indien herkenbaar op bronpagina; controleer prijzen bij Dirk.'}
+ OUT.write_text(json.dumps(data,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+ print(data['status']['Dirk'])
+if __name__=='__main__':main()

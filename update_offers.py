@@ -15,8 +15,40 @@ PAGES=[BASE+'/aanbiedingen',BASE+'/aanbiedingen/vanaf-woensdag',BASE+'/aanbiedin
 OUT=Path(__file__).with_name('offers.json')
 MONTHS={'januari':1,'februari':2,'maart':3,'april':4,'mei':5,'juni':6,'juli':7,'augustus':8,'september':9,'oktober':10,'november':11,'december':12}
 ACTION=re.compile(r'\b(?:actie|aanbieding|feestprijs|stuntprijs|extreem goedkoop|korting|gratis|voor|van|weekend|op=op|kanskoop|per stuk|per kilo)\b',re.I)
-OLDNEW=re.compile(r'\bvan\s+(\d{1,3}[.,]\d{2})(?:\s*-\s*\d{1,3}[.,]\d{2})?\s+(\d{1,3})\s+(\d{2})\b',re.I)
-PRICETOKEN=re.compile(r'(?<!\d)(\d{1,3})\s+(\d{2})(?!\d)')
+OLDNEW=re.compile(r'\bvan\s+(\d{1,3}[.,]\d{2})(?:\s*-\s*\d{1,3}[.,]\d{2})?\s+(?:(\d{1,3})\s+)?(\d{2})(?!\d)',re.I)
+EXPLICIT=re.compile(r'(?<!\d)(\d{1,3})[.,](\d{2})(?!\d)')
+CENTS=re.compile(r'(?<!\d)(\d{2})(?!\d)')
+
+
+def parse_price_prefix(prefix):
+    """Only interpret text *before* the product title; never scan size/description.
+
+    Returns (price, old). If the price cannot be identified unambiguously,
+    return (None, None), rather than publishing a fabricated price.
+    """
+    prefix=re.sub(r'\s+',' ',prefix).strip()
+    m=OLDNEW.search(prefix)
+    if m:
+        old=money(m[1])
+        price=money((m[2] or '0')+'.'+m[3])
+        if old and price and price<old:return price,old
+    # Without a reference price, require a recognizable offer marker and
+    # a single price at the end of the price block.
+    if not re.search(r'\b(?:actie|feestprijs|stuntprijs|per stuk|per zak|per net|per bak|per schaal|per kilo|per pak|per fles|op=op|extreem goedkoop|voor)\b',prefix,re.I):
+        return None,None
+    # Strip quantities like 1 KILO and 250 GRAM, which aren't prices.
+    prefix=re.sub(r'\b\d+(?:[.,]\d+)?\s*(?:kg|kilo|gram|g|ml|liter|cl|stuks)\b',' ',prefix,flags=re.I)
+    # Price with explicit decimal point/comma.
+    m=re.search(r'(?:^|\s)(\d{1,3}[.,]\d{2})\s*$',prefix)
+    if m:return money(m[1]),None
+    # Split euro/cents format, only at the very end.
+    m=re.search(r'(?:^|\s)(\d{1,2})\s+(\d{2})\s*$',prefix)
+    if m:return money(m[1]+'.'+m[2]),None
+    # Standalone cents (99 -> EUR 0.99), only with an action marker.
+    m=re.search(r'(?:^|\s)(\d{2})\s*$',prefix)
+    if m:return money('0.'+m[1]),None
+    return None,None
+
 
 def money(value):
  try:
@@ -70,16 +102,15 @@ def card_offer(a,valid_until):
  # Remove trailing prices/offer labels from the product title.
  name=re.split(r'\b(?:actie|van\s+\d+[.,]\d{2}|voeg toe)\b',name,maxsplit=1,flags=re.I)[0].strip()
  if not 3<=len(name)<=150:return None
- m=OLDNEW.search(text)
- old=money(m[1]) if m else None
- price=money(m[2]+'.'+m[3]) if m else None
- if not price:
-  # Single price accepted only when the card explicitly signals an action.
-  if not ACTION.search(text):return None
-  tokens=PRICETOKEN.findall(text)
-  if not tokens:return None
-  price=money(tokens[-1][0]+'.'+tokens[-1][1])
+ # Only parse the price block before the product title.
+ # This prevents "1 kg 99" or product IDs from becoming EUR 19.99.
+ match=re.search(re.escape(name),text,re.I)
+ prefix=text[:match.start()] if match else ''
+ price,old=parse_price_prefix(prefix)
  if not price:return None
+ # High single prices without a reference price are frequently merged digits.
+ # Skip them until a structured price element confirms the amount.
+ if old is None and price > 15:return None
  if old is not None and old<=price:old=None
  size=re.search(r'\b\d+(?:[.,]\d+)?\s*(?:gram|kg|g|ml|liter|stuks|cl)\b',text,re.I)
  deal='Actieprijs' if old else 'Aanbieding, normale prijs niet vermeld'

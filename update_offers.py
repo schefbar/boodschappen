@@ -34,6 +34,33 @@ def graph_nodes(value):
                 yield from graph_nodes(value[field])
 
 
+def clean_name(value):
+    name = re.sub(r'\s+', ' ', str(value or '')).strip()
+    name = re.sub(r'^(?:foto\s+van\s+)+', '', name, flags=re.I)
+    name = re.split(r'\bvan\s+\d{1,3}[.,]\d{2}\b', name, maxsplit=1, flags=re.I)[0].strip()
+    return name
+
+
+def image_url(value):
+    if isinstance(value, list):
+        value = next((v for v in value if isinstance(v, str)), '')
+    if isinstance(value, dict):
+        value = value.get('url') or value.get('contentUrl')
+    if not isinstance(value, str) or not value.strip():
+        return None
+    url = urljoin(DIRK, value.strip())
+    return url if url.startswith('https://') else None
+
+
+def add_unique(result, offer):
+    # Product page URL is more reliable than text when deduplicating.
+    url = offer['url'].split('?', 1)[0].rstrip('/')
+    key = url if '/boodschappen/' in url else clean_name(offer['name']).casefold()
+    old = result.get(key)
+    if not old or (offer.get('image') and not old.get('image')):
+        result[key] = offer
+
+
 def parse_dirk(html):
     soup = BeautifulSoup(html, 'html.parser')
     offers = {}
@@ -51,7 +78,7 @@ def parse_dirk(html):
                 types = [types]
             if 'Product' not in types:
                 continue
-            name = str(product.get('name', '')).strip()
+            name = clean_name(product.get('name', ''))
             if not name:
                 continue
             entries = product.get('offers') or []
@@ -85,7 +112,7 @@ def parse_dirk(html):
                     except ValueError:
                         continue
                 url = urljoin(DIRK, str(product.get('url') or entry.get('url') or DIRK))
-                offers[url + '|' + name] = make_offer(name, price, old, url, until)
+                add_unique(offers, make_offer(name, price, old, url, until, image_url(product.get('image'))))
 
     # Alternatief: herken oude/nieuwe prijs binnen dezelfde Dirk-productkaart.
     for anchor in soup.select('a[href*="/boodschappen/"]'):
@@ -106,21 +133,26 @@ def parse_dirk(html):
         if not name:
             image = anchor.find('img')
             name = image.get('alt', '').strip() if image else ''
-        name = re.sub(r'\s+', ' ', name)
-        name = re.split(r'\bvan\s+\d{1,3}[.,]\d{2}\b', name, maxsplit=1, flags=re.I)[0].strip()
+        name = clean_name(name)
         if not (3 <= len(name) <= 140 and price and old and old > price):
             continue
-        offers[url + '|' + name] = make_offer(name, price, old, url)
+        img = anchor.find('img') or card.find('img')
+        src = None
+        if img:
+            src = img.get('data-src') or img.get('src') or img.get('data-original')
+            if not src and img.get('srcset'):
+                src = img['srcset'].split(',')[0].strip().split(' ')[0]
+        add_unique(offers, make_offer(name, price, old, url, image=image_url(src)))
 
     return list(offers.values()), product_prices
 
 
-def make_offer(name, price, old, url, until=None):
+def make_offer(name, price, old, url, until=None, image=None):
     return {
         'id': url + '|' + name, 'name': name, 'brand': '', 'size': '',
         'store': 'Dirk', 'cat': 'Overig', 'category': 'Overig',
         'price': price, 'old': old, 'icon': '🛒', 'url': url,
-        'validUntil': until, 'deal': 'Controleer actievoorwaarden bij Dirk'
+        'image': image, 'validUntil': until, 'deal': 'Controleer actievoorwaarden bij Dirk'
     }
 
 

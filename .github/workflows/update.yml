@@ -1,0 +1,37 @@
+import json,re,datetime,pathlib,requests
+from bs4 import BeautifulSoup
+from urllib.parse import urljoin
+URL='https://www.dirk.nl/aanbiedingen'
+def extract_dirk(html):
+ soup=BeautifulSoup(html,'html.parser'); found=[];seen=set()
+ for a in soup.select('a[href*="/boodschappen/"]'):
+  url=urljoin(URL,a.get('href',''))
+  if url in seen:continue
+  card=a
+  for _ in range(4):
+   if not card.parent or len(card.parent.get_text(' ',strip=True))>450:break
+   card=card.parent
+  text=' '.join(card.stripped_strings)
+  m=re.search(r'\bvan\s+(\d{1,3}[.,]\d{2})\s+(\d{1,3})\s+(\d{2})\b',text,re.I)
+  if not m:continue
+  old=float(m[1].replace(',','.'));price=float(m[2]+'.'+m[3])
+  name=' '.join(a.stripped_strings).strip()
+  if not name:
+   img=a.find('img');name=img.get('alt','') if img else ''
+  name=re.sub(r'\s+',' ',name).strip()
+  if not (3<=len(name)<=140 and 0<price<old<1000):continue
+  seen.add(url)
+  found.append({'id':url,'name':name,'store':'Dirk','price':price,'old':old,'url':url,'size':'','category':'Overig'})
+ return found
+
+def main():
+ now=datetime.datetime.now(datetime.timezone.utc).isoformat()
+ try:
+  r=requests.get(URL,timeout=25,headers={'User-Agent':'Mozilla/5.0'});r.raise_for_status()
+  offers=extract_dirk(r.text)
+  status='OK' if offers else 'Geen aanbiedingen herkend; HTML mogelijk gewijzigd'
+ except requests.RequestException as e:
+  offers=[];status='Ophalen mislukt: '+type(e).__name__
+ pathlib.Path(__file__).with_name('offers.json').write_text(json.dumps({'updatedAt':now,'status':status,'offers':offers},ensure_ascii=False,indent=2),encoding='utf-8')
+ print(status,len(offers))
+if __name__=='__main__':main()

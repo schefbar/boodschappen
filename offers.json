@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T11:18:55.155662+00:00",
+  "updatedAt": "2026-12-22T11:37:01.335390+00:00",
   "offers": [
     {
       "id": "https://www.dirk.nl/boodschappen/aardappelen-groente-fruit/groente/1%20de%20beste%20gesneden%20champignons/103735",
@@ -1159,6 +1159,996 @@
   ],
   "sources": {
     "Dirk": "https://www.dirk.nl/aanbiedingen"
+  },
+  "audit": {
+    "candidateCount": 162,
+    "recognizedCount": 77,
+    "unrecognizedCount": 85,
+    "unlinkedCount": 69,
+    "byCategory": {
+      "Aardappelen, groente & fruit": {
+        "found": 29,
+        "recognized": 24,
+        "unrecognized": 5
+      },
+      "Vlees & vis": {
+        "found": 31,
+        "recognized": 21,
+        "unrecognized": 10
+      },
+      "Brood, beleg & koek": {
+        "found": 21,
+        "recognized": 5,
+        "unrecognized": 16
+      },
+      "Zuivel & kaas": {
+        "found": 11,
+        "recognized": 4,
+        "unrecognized": 7
+      },
+      "Dranken, sap, koffie & thee": {
+        "found": 38,
+        "recognized": 17,
+        "unrecognized": 21
+      },
+      "Voorraadkast": {
+        "found": 9,
+        "recognized": 1,
+        "unrecognized": 8
+      },
+      "Huishoud & huisdieren": {
+        "found": 18,
+        "recognized": 5,
+        "unrecognized": 13
+      },
+      "Maaltijden, salades & tapas": {
+        "found": 4,
+        "recognized": 0,
+        "unrecognized": 4
+      },
+      "Diepvries": {
+        "found": 1,
+        "recognized": 0,
+        "unrecognized": 1
+      }
+    },
+    "unrecognized": [
+      {
+        "key": "https://www.dirk.nl/boodschappen/aardappelen-groente-fruit/groente/gourmetgroenten/99889",
+        "name": "Gourmetgroenten 260 g",
+        "category": "Aardappelen, groente & fruit",
+        "hasProductLink": true,
+        "url": "https://www.dirk.nl/boodschappen/aardappelen-groente-fruit/groente/gourmetgroenten/99889",
+        "image": "https://web-fileserver.dirk.nl/artikelen%2F458807_2026-12-20_03-05-57-573_97b09a08-0f45-4472-b88f-9cfc23dc3cae.png?width=190",
+        "recognized": false,
+        "reason": "Prijs of actievoorwaarden niet betrouwbaar herkend",
+        "sample": "2 49 Gourmetgroenten 260 g"
+      },
+      {
+        "key": "https://www.dirk.nl/boodschappen/aardappelen-groente-fruit/fruit/kistje%20mandarijnen/4553",
+        "name": "Kistje mandarijnen 2,3 kg",
+        "category": "Aardappelen, groente & fruit",
+        "hasProductLink": true,
+        "url": "https://www.dirk.nl/boodschappen/aardappelen-groente-fruit/fruit/kistje%20mandarijnen/4553",
+        "image": "https://web-fileserver.dirk.nl/artikelen%2F213535_1_268720_638995719500182302.png?width=190",
+        "recognized": false,
+        "reason": "Prijs of actievoorwaarden niet betrouwbaar herkend",
+        "sample": "PER KIST 4 99 Kistje mandarijnen 2,3 kg"
+      },
+      {
+        "key": "https://www.dirk.nl/boodschappen/vlees-vis/overig-vlees-gevogelte/buytenlust%20hertenbiefstuk%202%20stuks/44218",
+        "name": "Buytenlust Hertenbiefstuk 2 stuks 200 g",
+        "category": "Vlees & vis",
+        "hasProductLink": true,
+        "url": "https://www.dirk.nl/boodschappen/vlees-vis/overig-vlees-gevogelte/buytenlust%20hertenbiefstuk%202%20stuks/44218",
+        "image": "https://web-fileserver.dirk.nl/offers%2F7fe2bb08-db45-4671-bc53-628a80a7ed84.png?width=190",
+        "recognized": false,
+        "reason": "Prijs of actievoorwaarden niet betrouwbaar herkend",
+        "sample": "200 GRAM 5 99 Buytenlust Hertenbiefstuk 2 stuks 200 g"
+      },
+      {
+        "key": "https://www.dirk.nl/boodschappen/vlees-vis/vleeswaren/woorts%20ossenworst%20met%20truffelsmaak/113946",
+        "name": "Woorts Ossenworst met truffelsmaak 150 g",
+        "category": "Vlees & vis",
+        "hasProductLink": true,
+        "url": "https://www.dirk.nl/boodschappen/vlees-vis/vleeswaren/woorts%20ossenworst%20met%20truffelsmaak/113946",
+        "image": "https://web-fileserver.dirk.nl/offers%2F3704a67d-16d8-4a10-b0c4-f1bed21b089d.png?width=190",
+        "recognized": false,
+        "reason": "Prijs of actievoorwaarden niet betrouwbaar herkend",
+        "sample": "2 49 Woorts Ossenworst met truffelsmaak 150 g"
+      },
+      {
+        "key": "https://www.dirk.nl/boodschappen/vlees-vis/bbq-gourmet-fondue/van%20t%20huijs%20varkensfilet%20braadstuk/120354",
+        "name": "Van 't Huijs Varkensfilet braadstuk 600 g",
+        "category": "Vlees & vis",
+        "hasProductLink": true,
+        "url": "https://www.dirk.nl/boodschappen/vlees-vis/bbq-gourmet-fondue/van%20t%20huijs%20varkensfilet%20braadstuk/120354",
+        "image": "https://web-fileserver.dirk.nl/offers%2Fd4309ca4-d939-4f1d-bc38-feef2a2f1077.png?width=190",
+        "recognized": false,
+        "reason": "Prijs of actievoorwaarden niet betrouwbaar herkend",
+        "sample": "KERSTSTUNT 5 99 Van 't Huijs Varkensfilet braadstuk 600 g"
+      },
+      {
+        "key": "https://www.dirk.nl/boodschappen/brood-beleg-koek/brood/van%20t%20huijs%20partybroodjes%2015%20stuks/98247",
+        "name": "Van 't Huijs Partybroodjes 15 stuks Per pak",
+        "category": "Brood, beleg & koek",
+        "hasProductLink": true,
+        "url": "https://www.dirk.nl/boodschappen/brood-beleg-koek/brood/van%20t%20huijs%20partybroodjes%2015%20stuks/98247",
+        "image": "https://web-fileserver.dirk.nl/offers%2Ff94efdd2-9682-43ad-8d1e-2833d32ebb11.png?width=190",
+        "recognized": false,
+        "reason": "Prijs of actievoorwaarden niet betrouwbaar herkend",
+        "sample": "15 STUKS 2 49 Van 't Huijs Partybroodjes 15 stuks Per pak"
+      },
+      {
+        "key": "https://www.dirk.nl/boodschappen/brood-beleg-koek/brood/vers%20mini%20mix%20bagel/118615",
+        "name": "Vers Mini mix bagel 6 Stuks",
+        "category": "Brood, beleg & koek",
+        "hasProductLink": true,
+        "url": "https://www.dirk.nl/boodschappen/brood-beleg-koek/brood/vers%20mini%20mix%20bagel/118615",
+        "image": "https://web-fileserver.dirk.nl/offers%2F365b2159-0755-4bfb-9d37-640a55e88450.png?width=190",
+        "recognized": false,
+        "reason": "Prijs of actievoorwaarden niet betrouwbaar herkend",
+        "sample": "6-PACK 1 99 Vers Mini mix bagel 6 Stuks"
+      },
+      {
+        "key": "https://www.dirk.nl/boodschappen/brood-beleg-koek/brood/van%20t%20huijs%20appel-kaneel%20stol/127936",
+        "name": "VAN 'T HUIJS Appel-kaneel stol 700 g",
+        "category": "Brood, beleg & koek",
+        "hasProductLink": true,
+        "url": "https://www.dirk.nl/boodschappen/brood-beleg-koek/brood/van%20t%20huijs%20appel-kaneel%20stol/127936",
+        "image": "https://web-fileserver.dirk.nl/offers%2Fac70f41c-4465-49b7-97f5-faec9e9d8c02.png?width=190",
+        "recognized": false,
+        "reason": "Prijs of actievoorwaarden niet betrouwbaar herkend",
+        "sample": "3 49 VAN 'T HUIJS Appel-kaneel stol 700 g"
+      },
+      {
+        "key": "https://www.dirk.nl/boodschappen/brood-beleg-koek/brood/van%20t%20huijs%20scones%20met%20rozijnen/128315",
+        "name": "VAN 'T HUIJS Scones met rozijnen 4 Stuks",
+        "category": "Brood, beleg & koek",
+        "hasProductLink": true,
+        "url": "https://www.dirk.nl/boodschappen/brood-beleg-koek/brood/van%20t%20huijs%20scones%20met%20rozijnen/128315",
+        "image": "https://web-fileserver.dirk.nl/offers%2F2026a4e4-eece-4750-82f8-b6186ea2a23b.png?width=190",
+        "recognized": false,
+        "reason": "Prijs of actievoorwaarden niet betrouwbaar herkend",
+        "sample": "2 49 VAN 'T HUIJS Scones met rozijnen 4 Stuks"
+      },
+      {
+        "key": "https://www.dirk.nl/boodschappen/brood-beleg-koek/brood/van%20t%20huijs%20burgerbroodjes%20brioche%20mini/102508",
+        "name": "Van 't Huijs Burgerbroodjes brioche mini 8 stuks",
+        "category": "Brood, beleg & koek",
+        "hasProductLink": true,
+        "url": "https://www.dirk.nl/boodschappen/brood-beleg-koek/brood/van%20t%20huijs%20burgerbroodjes%20brioche%20mini/102508",
+        "image": "https://web-fileserver.dirk.nl/offers%2F022121c9-991a-4524-bb9a-0ab0cbb0856e.png?width=190",
+        "recognized": false,
+        "reason": "Prijs of actievoorwaarden niet betrouwbaar herkend",
+        "sample": "99 Van 't Huijs Burgerbroodjes brioche mini 8 stuks"
+      },
+      {
+        "key": "https://www.dirk.nl/boodschappen/brood-beleg-koek/brood/van%20t%20huijs%20tulbandcake%20red%20velvet/128125",
+        "name": "VAN 'T HUIJS Tulbandcake red velvet 350 g",
+        "category": "Brood, beleg & koek",
+        "hasProductLink": true,
+        "url": "https://www.dirk.nl/boodschappen/brood-beleg-koek/brood/van%20t%20huijs%20tulbandcake%20red%20velvet/128125",
+        "image": "https://web-fileserver.dirk.nl/offers%2F1d7515d5-f09c-4936-bcaf-99a919ddaa4d.png?width=190",
+        "recognized": false,
+        "reason": "Prijs of actievoorwaarden niet betrouwbaar herkend",
+        "sample": "3 49 VAN 'T HUIJS Tulbandcake red velvet 350 g"
+      },
+      {
+        "key": "https://www.dirk.nl/boodschappen/brood-beleg-koek/vers-klein-gebak/winter%20kasteeltjes/118805",
+        "name": "Winter kasteeltjes 4 stuks",
+        "category": "Brood, beleg & koek",
+        "hasProductLink": true,
+        "url": "https://www.dirk.nl/boodschappen/brood-beleg-koek/vers-klein-gebak/winter%20kasteeltjes/118805",
+        "image": "https://web-fileserver.dirk.nl/offers%2F4a9e52d6-abee-44c6-bd98-2f2c2afee516.png?width=190",
+        "recognized": false,
+        "reason": "Prijs of actievoorwaarden niet betrouwbaar herkend",
+        "sample": "4-PACK 2 99 Winter kasteeltjes 4 stuks"
+      },
+      {
+        "key": "https://www.dirk.nl/boodschappen/brood-beleg-koek/broodbeleg/clotted%20cream/26973",
+        "name": "Clotted cream 170 g",
+        "category": "Brood, beleg & koek",
+        "hasProductLink": true,
+        "url": "https://www.dirk.nl/boodschappen/brood-beleg-koek/broodbeleg/clotted%20cream/26973",
+        "image": "https://web-fileserver.dirk.nl/offers%2F9acd6be8-3f6d-4234-8483-8775b7960704.png?width=190",
+        "recognized": false,
+        "reason": "Prijs of actievoorwaarden niet betrouwbaar herkend",
+        "sample": "3 49 Clotted cream 170 g"
+      },
+      {
+        "key": "https://www.dirk.nl/boodschappen/zuivel-kaas/toetjes/van%20t%20huijs%20tiramisu/100439",
+        "name": "Van 't Huijs Tiramisu 300 g",
+        "category": "Zuivel & kaas",
+        "hasProductLink": true,
+        "url": "https://www.dirk.nl/boodschappen/zuivel-kaas/toetjes/van%20t%20huijs%20tiramisu/100439",
+        "image": "https://web-fileserver.dirk.nl/offers%2F3c9ed20d-d61b-4145-a2f8-7ed9f4c64999.png?width=190",
+        "recognized": false,
+        "reason": "Prijs of actievoorwaarden niet betrouwbaar herkend",
+        "sample": "2 99 Van 't Huijs Tiramisu 300 g"
+      },
+      {
+        "key": "https://www.dirk.nl/boodschappen/snacks-snoep/zoutjes/euro%20patisserie%20roomboter%20mini%20kaasstengels%20met%20zaden/90653",
+        "name": "Euro Patisserie Roomboter mini kaasstengels met zaden 100 g",
+        "category": "Huishoud & huisdieren",
+        "hasProductLink": true,
+        "url": "https://www.dirk.nl/boodschappen/snacks-snoep/zoutjes/euro%20patisserie%20roomboter%20mini%20kaasstengels%20met%20zaden/90653",
+        "image": "https://web-fileserver.dirk.nl/offers%2Ffe127abd-b705-46b5-8c46-bd12220e825e.png?width=190",
+        "recognized": false,
+        "reason": "Prijs of actievoorwaarden niet betrouwbaar herkend",
+        "sample": "Snacks & snoep van 3.19 1 99 1 de Beste Cashewnoten Kuip 170 gram. 1 49 Euro Patisserie Roomboter mini kaasstengels met zaden 100 g van 2.09 - 2.95 1 99 Duyvis Zak 275 gram. KERSTSTUNT 99 Lonka Soft nougat pinda vruchten 170 g van 1.99 - 2.19 1 49 LU"
+      },
+      {
+        "key": "https://www.dirk.nl/boodschappen/snacks-snoep/chocolade/lonka%20soft%20nougat%20pinda%20vruchten/129790",
+        "name": "Lonka Soft nougat pinda vruchten 170 g",
+        "category": "Huishoud & huisdieren",
+        "hasProductLink": true,
+        "url": "https://www.dirk.nl/boodschappen/snacks-snoep/chocolade/lonka%20soft%20nougat%20pinda%20vruchten/129790",
+        "image": "https://web-fileserver.dirk.nl/offers%2Ffe127abd-b705-46b5-8c46-bd12220e825e.png?width=190",
+        "recognized": false,
+        "reason": "Prijs of actievoorwaarden niet betrouwbaar herkend",
+        "sample": "Snacks & snoep van 3.19 1 99 1 de Beste Cashewnoten Kuip 170 gram. 1 49 Euro Patisserie Roomboter mini kaasstengels met zaden 100 g van 2.09 - 2.95 1 99 Duyvis Zak 275 gram. KERSTSTUNT 99 Lonka Soft nougat pinda vruchten 170 g van 1.99 - 2.19 1 49 LU"
+      },
+      {
+        "key": "unlinked:https://web-fileserver.dirk.nl/offers%2Ffcff102c-e4b5-473a-b9c3-66b6e5ca9606.png",
+        "name": "Fruitsalade, meloen medley of granaatappelpitjes",
+        "category": "Aardappelen, groente & fruit",
+        "hasProductLink": false,
+        "url": null,
+        "image": "https://web-fileserver.dirk.nl/offers%2Ffcff102c-e4b5-473a-b9c3-66b6e5ca9606.png?width=190",
+        "recognized": false,
+        "reason": "Actie zonder productlink; prijs nog niet gevalideerd",
+        "sample": "van 3.99 3 49 Fruitsalade, meloen medley of granaatappelpitjes Schaal 500 of 185 gram. OP=OP"
+      },
+      {
+        "key": "unlinked:https://web-fileserver.dirk.nl/offers%2F79ed645a-1ec9-43f3-8c0e-8b045996e157.png",
+        "name": "Van 't Huijs Hasselback aardappelen of truffelgratin",
+        "category": "Aardappelen, groente & fruit",
+        "hasProductLink": false,
+        "url": null,
+        "image": "https://web-fileserver.dirk.nl/offers%2F79ed645a-1ec9-43f3-8c0e-8b045996e157.png?width=190",
+        "recognized": false,
+        "reason": "Actie zonder productlink; prijs nog niet gevalideerd",
+        "sample": "2 49 Van 't Huijs Hasselback aardappelen of truffelgratin Schaal 450 of 500 gram. OP=OP"
+      },
+      {
+        "key": "unlinked:https://web-fileserver.dirk.nl/offers%2F601934f4-9403-4a4e-97e1-daeb2f192146.png",
+        "name": "Belsun fruit op siroop",
+        "category": "Aardappelen, groente & fruit",
+        "hasProductLink": false,
+        "url": null,
+        "image": "https://web-fileserver.dirk.nl/offers%2F601934f4-9403-4a4e-97e1-daeb2f192146.png?width=190",
+        "recognized": false,
+        "reason": "Actie zonder productlink; prijs nog niet gevalideerd",
+        "sample": "1 79 Belsun fruit op siroop Blik 850 ml. OP=OP"
+      },
+      {
+        "key": "unlinked:https://web-fileserver.dirk.nl/offers%2F8071f149-8d77-4cdf-8308-46e7624e626f.png",
+        "name": "Van 't Huijs Gourmet mini's",
+        "category": "Vlees & vis",
+        "hasProductLink": false,
+        "url": null,
+        "image": "https://web-fileserver.dirk.nl/offers%2F8071f149-8d77-4cdf-8308-46e7624e626f.png?width=190",
+        "recognized": false,
+        "reason": "Actie zonder productlink; prijs nog niet gevalideerd",
+        "sample": "1 99 Van 't Huijs Gourmet mini's Schaal 150 - 180 gram. OP=OP"
+      },
+      {
+        "key": "unlinked:https://web-fileserver.dirk.nl/offers%2Fc8427dc0-fdaa-4e39-9231-43cce2702392.png",
+        "name": "1 de Beste Jamon serrano of antipasti",
+        "category": "Vlees & vis",
+        "hasProductLink": false,
+        "url": null,
+        "image": "https://web-fileserver.dirk.nl/offers%2Fc8427dc0-fdaa-4e39-9231-43cce2702392.png?width=190",
+        "recognized": false,
+        "reason": "Actie zonder productlink; prijs nog niet gevalideerd",
+        "sample": "van 4.39 2 99 1 de Beste Jamon serrano of antipasti Pak 110 gram. OP=OP"
+      },
+      {
+        "key": "unlinked:https://web-fileserver.dirk.nl/offers%2F4575f393-bdb8-47de-9082-b4acbdaaccdd.png",
+        "name": "Van 't Huijs Gourmet mini's",
+        "category": "Vlees & vis",
+        "hasProductLink": false,
+        "url": null,
+        "image": "https://web-fileserver.dirk.nl/offers%2F4575f393-bdb8-47de-9082-b4acbdaaccdd.png?width=190",
+        "recognized": false,
+        "reason": "Actie zonder productlink; prijs nog niet gevalideerd",
+        "sample": "1 49 Van 't Huijs Gourmet mini's Pak 120 - 168 gram. OP=OP"
+      },
+      {
+        "key": "unlinked:https://web-fileserver.dirk.nl/offers%2F9a6a670e-9f02-4d79-ac79-caf164b47336.png",
+        "name": "Van 't Huijs Gourmet mini's",
+        "category": "Vlees & vis",
+        "hasProductLink": false,
+        "url": null,
+        "image": "https://web-fileserver.dirk.nl/offers%2F9a6a670e-9f02-4d79-ac79-caf164b47336.png?width=190",
+        "recognized": false,
+        "reason": "Actie zonder productlink; prijs nog niet gevalideerd",
+        "sample": "2 49 Van 't Huijs Gourmet mini's Pak 130 - 200 gram. OP=OP"
+      },
+      {
+        "key": "unlinked:https://web-fileserver.dirk.nl/offers%2F6cd92f9e-07e1-42a9-adf5-2825b8a6e04f.png",
+        "name": "Van 't Huijs Gourmet mini's",
+        "category": "Vlees & vis",
+        "hasProductLink": false,
+        "url": null,
+        "image": "https://web-fileserver.dirk.nl/offers%2F6cd92f9e-07e1-42a9-adf5-2825b8a6e04f.png?width=190",
+        "recognized": false,
+        "reason": "Actie zonder productlink; prijs nog niet gevalideerd",
+        "sample": "XL-PAK 3 49 Van 't Huijs Gourmet mini's Pak 10 - 12 stuks of 250 gram. OP=OP"
+      },
+      {
+        "key": "unlinked:https://web-fileserver.dirk.nl/offers%2F50b6a6e3-438e-40ad-8aee-0107c2bcde40.png",
+        "name": "Unox ragout",
+        "category": "Vlees & vis",
+        "hasProductLink": false,
+        "url": null,
+        "image": "https://web-fileserver.dirk.nl/offers%2F50b6a6e3-438e-40ad-8aee-0107c2bcde40.png?width=190",
+        "recognized": false,
+        "reason": "Actie zonder productlink; prijs nog niet gevalideerd",
+        "sample": "KERSTSTUNT van 2.39 - 2.79 1 39 Unox ragout Blik 400 gram."
+      },
+      {
+        "key": "unlinked:https://web-fileserver.dirk.nl/offers%2F0a6230b8-3966-4167-a412-c0dc97094bb0.png",
+        "name": "Van 't Huijs Kipmedaillons of kipdijrolletjes met truffel",
+        "category": "Vlees & vis",
+        "hasProductLink": false,
+        "url": null,
+        "image": "https://web-fileserver.dirk.nl/offers%2F0a6230b8-3966-4167-a412-c0dc97094bb0.png?width=190",
+        "recognized": false,
+        "reason": "Actie zonder productlink; prijs nog niet gevalideerd",
+        "sample": "2-PACK 3 99 Van 't Huijs Kipmedaillons of kipdijrolletjes met truffel OP=OP"
+      },
+      {
+        "key": "unlinked:https://web-fileserver.dirk.nl/offers%2F6f364eea-90a0-4aab-8e78-81985c9ed92e.png",
+        "name": "Van 't Huijs Chinois of vlechtbrood kaneel",
+        "category": "Brood, beleg & koek",
+        "hasProductLink": false,
+        "url": null,
+        "image": "https://web-fileserver.dirk.nl/offers%2F6f364eea-90a0-4aab-8e78-81985c9ed92e.png?width=190",
+        "recognized": false,
+        "reason": "Actie zonder productlink; prijs nog niet gevalideerd",
+        "sample": "2 99 Van 't Huijs Chinois of vlechtbrood kaneel Per stuk 440 of 500 gram. OP=OP"
+      },
+      {
+        "key": "unlinked:https://web-fileserver.dirk.nl/offers%2F1b2a9b76-e362-4be6-82e1-a58aa599a7b9.png",
+        "name": "De Ruijter of Venz hagelslag",
+        "category": "Brood, beleg & koek",
+        "hasProductLink": false,
+        "url": null,
+        "image": "https://web-fileserver.dirk.nl/offers%2F1b2a9b76-e362-4be6-82e1-a58aa599a7b9.png?width=190",
+        "recognized": false,
+        "reason": "Actie zonder productlink; prijs nog niet gevalideerd",
+        "sample": "van 2.59 - 3.75 2 49 De Ruijter of Venz hagelslag Pak 200 - 400 gram of pak 8 stuks."
+      },
+      {
+        "key": "unlinked:https://web-fileserver.dirk.nl/offers%2F2607bd50-07f3-4f6a-a9e6-0f817f7096dc.png",
+        "name": "Bonne Maman confiture",
+        "category": "Brood, beleg & koek",
+        "hasProductLink": false,
+        "url": null,
+        "image": "https://web-fileserver.dirk.nl/offers%2F2607bd50-07f3-4f6a-a9e6-0f817f7096dc.png?width=190",
+        "recognized": false,
+        "reason": "Actie zonder productlink; prijs nog niet gevalideerd",
+        "sample": "KERSTKRAKER van 3.15 - 3.59 1 79 Bonne Maman confiture Pot 370 gram."
+      },
+      {
+        "key": "unlinked:https://web-fileserver.dirk.nl/offers%2F4eb8777a-828c-4ea5-b129-1e1be649562e.png",
+        "name": "1 de Beste Afbakbrood",
+        "category": "Brood, beleg & koek",
+        "hasProductLink": false,
+        "url": null,
+        "image": "https://web-fileserver.dirk.nl/offers%2F4eb8777a-828c-4ea5-b129-1e1be649562e.png?width=190",
+        "recognized": false,
+        "reason": "Actie zonder productlink; prijs nog niet gevalideerd",
+        "sample": "van 0.78 - 1.99 69 1 de Beste Afbakbrood Per stuk of pak 4 of 6 stuks."
+      },
+      {
+        "key": "unlinked:https://web-fileserver.dirk.nl/offers%2Fedde8ff6-f194-44c7-bc42-e18054f33dc8.png",
+        "name": "Enkhuizer Jodekoeken",
+        "category": "Brood, beleg & koek",
+        "hasProductLink": false,
+        "url": null,
+        "image": "https://web-fileserver.dirk.nl/offers%2Fedde8ff6-f194-44c7-bc42-e18054f33dc8.png?width=190",
+        "recognized": false,
+        "reason": "Actie zonder productlink; prijs nog niet gevalideerd",
+        "sample": "van 2.49 - 2.75 1 29 Enkhuizer Jodekoeken Bus 190 - 323 gram."
+      },
+      {
+        "key": "unlinked:https://web-fileserver.dirk.nl/offers%2F455bd3b8-c40e-40ee-b40f-d756a7e78cb4.png",
+        "name": "LU mini crackers",
+        "category": "Brood, beleg & koek",
+        "hasProductLink": false,
+        "url": null,
+        "image": "https://web-fileserver.dirk.nl/offers%2F455bd3b8-c40e-40ee-b40f-d756a7e78cb4.png?width=190",
+        "recognized": false,
+        "reason": "Actie zonder productlink; prijs nog niet gevalideerd",
+        "sample": "van 1.99 - 2.19 1 49 LU mini crackers Pak 250 gram."
+      },
+      {
+        "key": "unlinked:https://web-fileserver.dirk.nl/offers%2Fda2f315e-3455-4e93-ab72-54856e4f67e6.png",
+        "name": "Van 't Huijs Winter pencees of spritsen",
+        "category": "Brood, beleg & koek",
+        "hasProductLink": false,
+        "url": null,
+        "image": "https://web-fileserver.dirk.nl/offers%2Fda2f315e-3455-4e93-ab72-54856e4f67e6.png?width=190",
+        "recognized": false,
+        "reason": "Actie zonder productlink; prijs nog niet gevalideerd",
+        "sample": "4-PACK 2 49 Van 't Huijs Winter pencees of spritsen OP=OP"
+      },
+      {
+        "key": "unlinked:https://web-fileserver.dirk.nl/offers%2F27ea3774-2f5f-4726-86a1-fddaecfe4316.png",
+        "name": "Van 't Huijs Winter taart of praliné stam",
+        "category": "Brood, beleg & koek",
+        "hasProductLink": false,
+        "url": null,
+        "image": "https://web-fileserver.dirk.nl/offers%2F27ea3774-2f5f-4726-86a1-fddaecfe4316.png?width=190",
+        "recognized": false,
+        "reason": "Actie zonder productlink; prijs nog niet gevalideerd",
+        "sample": "FEESTPRIJS 6 99 Van 't Huijs Winter taart of praliné stam Per stuk. OP=OP"
+      },
+      {
+        "key": "unlinked:https://web-fileserver.dirk.nl/offers%2F59ccce5c-ad2b-4521-a4ed-85f5ea73dcd3.png",
+        "name": "Campina Botergoud roomboter",
+        "category": "Zuivel & kaas",
+        "hasProductLink": false,
+        "url": null,
+        "image": "https://web-fileserver.dirk.nl/offers%2F59ccce5c-ad2b-4521-a4ed-85f5ea73dcd3.png?width=190",
+        "recognized": false,
+        "reason": "Actie zonder productlink; prijs nog niet gevalideerd",
+        "sample": "van 3.09 - 3.19 2 49 Campina Botergoud roomboter Wikkel 250 gram."
+      },
+      {
+        "key": "unlinked:https://web-fileserver.dirk.nl/offers%2F8b3e4c13-2c4a-4c16-9846-badef821f774.png",
+        "name": "Knoflook-, zeezout- of kruidenboter",
+        "category": "Zuivel & kaas",
+        "hasProductLink": false,
+        "url": null,
+        "image": "https://web-fileserver.dirk.nl/offers%2F8b3e4c13-2c4a-4c16-9846-badef821f774.png?width=190",
+        "recognized": false,
+        "reason": "Actie zonder productlink; prijs nog niet gevalideerd",
+        "sample": "89 Knoflook-, zeezout- of kruidenboter Kuip 100 gram."
+      },
+      {
+        "key": "unlinked:https://web-fileserver.dirk.nl/offers%2F370e60a2-8ccf-4c41-9011-408fc02fc73c.png",
+        "name": "Finest Selection kaas",
+        "category": "Zuivel & kaas",
+        "hasProductLink": false,
+        "url": null,
+        "image": "https://web-fileserver.dirk.nl/offers%2F370e60a2-8ccf-4c41-9011-408fc02fc73c.png?width=190",
+        "recognized": false,
+        "reason": "Actie zonder productlink; prijs nog niet gevalideerd",
+        "sample": "FEESTPRIJS van 2.29 - 3.49 1 99 Finest Selection kaas Pak 150 gram."
+      },
+      {
+        "key": "unlinked:https://web-fileserver.dirk.nl/offers%2Fa064a96a-8595-47e9-8b60-6757caf3e560.png",
+        "name": "Président, Castello of Saint Paulin",
+        "category": "Zuivel & kaas",
+        "hasProductLink": false,
+        "url": null,
+        "image": "https://web-fileserver.dirk.nl/offers%2Fa064a96a-8595-47e9-8b60-6757caf3e560.png?width=190",
+        "recognized": false,
+        "reason": "Actie zonder productlink; prijs nog niet gevalideerd",
+        "sample": "KERSTKRAKER van 2.39 - 3.35 1 99 Président, Castello of Saint Paulin Per stuk 125 - 200 gram. OP=OP"
+      },
+      {
+        "key": "unlinked:https://web-fileserver.dirk.nl/offers%2F77f439ee-7e18-4728-9031-384f4d08667a.png",
+        "name": "Kroon van Holland of Finest Selection kaas",
+        "category": "Zuivel & kaas",
+        "hasProductLink": false,
+        "url": null,
+        "image": "https://web-fileserver.dirk.nl/offers%2F77f439ee-7e18-4728-9031-384f4d08667a.png?width=190",
+        "recognized": false,
+        "reason": "Actie zonder productlink; prijs nog niet gevalideerd",
+        "sample": "FEESTPRIJS van 8.39 2 99 Kroon van Holland of Finest Selection kaas Per stuk 225 - 400 gram. OP=OP"
+      },
+      {
+        "key": "unlinked:https://web-fileserver.dirk.nl/offers%2F9a9e5135-3868-4871-9001-c26c89530e43.png",
+        "name": "Toblerone of Oreo cheesecakes of Bonne Maman crème brûlée",
+        "category": "Zuivel & kaas",
+        "hasProductLink": false,
+        "url": null,
+        "image": "https://web-fileserver.dirk.nl/offers%2F9a9e5135-3868-4871-9001-c26c89530e43.png?width=190",
+        "recognized": false,
+        "reason": "Actie zonder productlink; prijs nog niet gevalideerd",
+        "sample": "STUNTPRIJS van 3.79 - 3.89 1 99 Toblerone of Oreo cheesecakes of Bonne Maman crème brûlée Pak 2 stuks. OP=OP"
+      },
+      {
+        "key": "unlinked:https://web-fileserver.dirk.nl/offers%2F8d2feac3-016f-403a-8fa8-2a4fae491d63.png",
+        "name": "Diamond Allure",
+        "category": "Dranken, sap, koffie & thee",
+        "hasProductLink": false,
+        "url": null,
+        "image": "https://web-fileserver.dirk.nl/offers%2F8d2feac3-016f-403a-8fa8-2a4fae491d63.png?width=190",
+        "recognized": false,
+        "reason": "Actie zonder productlink; prijs nog niet gevalideerd",
+        "sample": "WIJNTOPPER van 4.99 3 99 Diamond Allure Fles 75 cl."
+      },
+      {
+        "key": "unlinked:https://web-fileserver.dirk.nl/offers%2F7c011be9-fe80-429c-b505-04368d9b9e2e.png",
+        "name": "Cruse Selection",
+        "category": "Dranken, sap, koffie & thee",
+        "hasProductLink": false,
+        "url": null,
+        "image": "https://web-fileserver.dirk.nl/offers%2F7c011be9-fe80-429c-b505-04368d9b9e2e.png?width=190",
+        "recognized": false,
+        "reason": "Actie zonder productlink; prijs nog niet gevalideerd",
+        "sample": "WIJNSTUNT van 4.65 3 49 Cruse Selection Fles 75 cl."
+      },
+      {
+        "key": "unlinked:https://web-fileserver.dirk.nl/offers%2Fc1635d40-50db-4b11-a96b-22db597f5142.png",
+        "name": "Gran Comensal Syrah of Chardonnay",
+        "category": "Dranken, sap, koffie & thee",
+        "hasProductLink": false,
+        "url": null,
+        "image": "https://web-fileserver.dirk.nl/offers%2Fc1635d40-50db-4b11-a96b-22db597f5142.png?width=190",
+        "recognized": false,
+        "reason": "Actie zonder productlink; prijs nog niet gevalideerd",
+        "sample": "WIJNSTUNT van 6.49 4 99 Gran Comensal Syrah of Chardonnay Fles 75 cl. OP=OP"
+      },
+      {
+        "key": "unlinked:https://web-fileserver.dirk.nl/offers%2F6d9976f5-78a5-435d-a44a-fc3f342b4699.png",
+        "name": "Freixenet Cava",
+        "category": "Dranken, sap, koffie & thee",
+        "hasProductLink": false,
+        "url": null,
+        "image": "https://web-fileserver.dirk.nl/offers%2F6d9976f5-78a5-435d-a44a-fc3f342b4699.png?width=190",
+        "recognized": false,
+        "reason": "Actie zonder productlink; prijs nog niet gevalideerd",
+        "sample": "EXTREEM GOEDKOOP elders 7,99 5 99 Freixenet Cava Fles 75 cl. OP=OP"
+      },
+      {
+        "key": "unlinked:https://web-fileserver.dirk.nl/offers%2F4e2576be-10fe-4474-8de1-5a42b120543d.png",
+        "name": "De Kuyper ready to serve cocktail 0.0",
+        "category": "Dranken, sap, koffie & thee",
+        "hasProductLink": false,
+        "url": null,
+        "image": "https://web-fileserver.dirk.nl/offers%2F4e2576be-10fe-4474-8de1-5a42b120543d.png?width=190",
+        "recognized": false,
+        "reason": "Actie zonder productlink; prijs nog niet gevalideerd",
+        "sample": "ALCOHOLVRIJ elders 9,99 4 99 De Kuyper ready to serve cocktail 0.0 Fles 50 cl. OP=OP"
+      },
+      {
+        "key": "unlinked:https://web-fileserver.dirk.nl/offers%2F687aeecb-7a9c-42cb-b163-aae4e90e0eb6.png",
+        "name": "Kerst topwijn",
+        "category": "Dranken, sap, koffie & thee",
+        "hasProductLink": false,
+        "url": null,
+        "image": "https://web-fileserver.dirk.nl/offers%2F687aeecb-7a9c-42cb-b163-aae4e90e0eb6.png?width=190",
+        "recognized": false,
+        "reason": "Actie zonder productlink; prijs nog niet gevalideerd",
+        "sample": "TOPKWALITEIT van 6.99 - 7.99 5 99 Kerst topwijn Fles 75 cl."
+      },
+      {
+        "key": "unlinked:https://web-fileserver.dirk.nl/offers%2Fa643e3c5-0e1e-4b60-b30a-8e4ab4d10006.png",
+        "name": "JP. Chenet Ice",
+        "category": "Dranken, sap, koffie & thee",
+        "hasProductLink": false,
+        "url": null,
+        "image": "https://web-fileserver.dirk.nl/offers%2Fa643e3c5-0e1e-4b60-b30a-8e4ab4d10006.png?width=190",
+        "recognized": false,
+        "reason": "Actie zonder productlink; prijs nog niet gevalideerd",
+        "sample": "MAGNUMFLES elders 13,29 9 99 JP. Chenet Ice Fles 1.5 liter. OP=OP"
+      },
+      {
+        "key": "unlinked:https://web-fileserver.dirk.nl/offers%2F5d843668-9c96-4909-8e76-89f959877e42.png",
+        "name": "Hertog Jan Grand Prestige, La Chouffe, Brugse Zot, Brouwerij t IJ of La Trappe",
+        "category": "Dranken, sap, koffie & thee",
+        "hasProductLink": false,
+        "url": null,
+        "image": "https://web-fileserver.dirk.nl/offers%2F5d843668-9c96-4909-8e76-89f959877e42.png?width=190",
+        "recognized": false,
+        "reason": "Actie zonder productlink; prijs nog niet gevalideerd",
+        "sample": "XL-FLES 3 99 Hertog Jan Grand Prestige, La Chouffe, Brugse Zot, Brouwerij t IJ of La Trappe Fles 75 cl. OP=OP"
+      },
+      {
+        "key": "unlinked:https://web-fileserver.dirk.nl/offers%2F24c72a58-44b9-4086-b565-eac35042efe7.png",
+        "name": "Terensi",
+        "category": "Dranken, sap, koffie & thee",
+        "hasProductLink": false,
+        "url": null,
+        "image": "https://web-fileserver.dirk.nl/offers%2F24c72a58-44b9-4086-b565-eac35042efe7.png?width=190",
+        "recognized": false,
+        "reason": "Actie zonder productlink; prijs nog niet gevalideerd",
+        "sample": "FEESTPRIJS 3 99 Terensi Fles 75 cl. OP=OP"
+      },
+      {
+        "key": "unlinked:https://web-fileserver.dirk.nl/offers%2Fd19cf52a-ae0d-4775-b3ba-0065a7da7351.png",
+        "name": "Starbucks koffiecups",
+        "category": "Dranken, sap, koffie & thee",
+        "hasProductLink": false,
+        "url": null,
+        "image": "https://web-fileserver.dirk.nl/offers%2Fd19cf52a-ae0d-4775-b3ba-0065a7da7351.png?width=190",
+        "recognized": false,
+        "reason": "Actie zonder productlink; prijs nog niet gevalideerd",
+        "sample": "EXTREEM GOEDKOOP van 4.29 - 4.99 2 99 Starbucks koffiecups Pak 10 stuks."
+      },
+      {
+        "key": "unlinked:https://web-fileserver.dirk.nl/offers%2Fd4ee5262-b8bf-446f-8926-fb331e447988.png",
+        "name": "Lavazza filterkoffie",
+        "category": "Dranken, sap, koffie & thee",
+        "hasProductLink": false,
+        "url": null,
+        "image": "https://web-fileserver.dirk.nl/offers%2Fd4ee5262-b8bf-446f-8926-fb331e447988.png?width=190",
+        "recognized": false,
+        "reason": "Actie zonder productlink; prijs nog niet gevalideerd",
+        "sample": "KOFFIESTUNT van 5.75 - 6.95 3 49 Lavazza filterkoffie Pak 250 gram."
+      },
+      {
+        "key": "unlinked:https://web-fileserver.dirk.nl/offers%2Fc5f5a899-7df0-425b-85fa-7c852087a2aa.png",
+        "name": "Dubbeldrank",
+        "category": "Dranken, sap, koffie & thee",
+        "hasProductLink": false,
+        "url": null,
+        "image": "https://web-fileserver.dirk.nl/offers%2Fc5f5a899-7df0-425b-85fa-7c852087a2aa.png?width=190",
+        "recognized": false,
+        "reason": "Actie zonder productlink; prijs nog niet gevalideerd",
+        "sample": "van 2.29 - 2.39 1 19 Dubbeldrank Pak 1 liter."
+      },
+      {
+        "key": "unlinked:https://web-fileserver.dirk.nl/offers%2Fe960e63c-5779-48d0-b625-728df12b2e45.png",
+        "name": "Starbucks ijskoffie",
+        "category": "Dranken, sap, koffie & thee",
+        "hasProductLink": false,
+        "url": null,
+        "image": "https://web-fileserver.dirk.nl/offers%2Fe960e63c-5779-48d0-b625-728df12b2e45.png?width=190",
+        "recognized": false,
+        "reason": "Actie zonder productlink; prijs nog niet gevalideerd",
+        "sample": "STUNTPRIJS van 1.91 - 2.69 99 Starbucks ijskoffie Beker 220 - 330 ml of fles 250 ml."
+      },
+      {
+        "key": "unlinked:https://web-fileserver.dirk.nl/offers%2Fbbf9f9e8-c919-47ce-af3f-a8a16d2497a8.png",
+        "name": "Coca-Cola, Fanta of Sprite",
+        "category": "Dranken, sap, koffie & thee",
+        "hasProductLink": false,
+        "url": null,
+        "image": "https://web-fileserver.dirk.nl/offers%2Fbbf9f9e8-c919-47ce-af3f-a8a16d2497a8.png?width=190",
+        "recognized": false,
+        "reason": "Actie zonder productlink; prijs nog niet gevalideerd",
+        "sample": "KERSTKNALLER van 1.99 - 2.09 1 19 Coca-Cola, Fanta of Sprite Fles 1 liter. OP=OP"
+      },
+      {
+        "key": "unlinked:https://web-fileserver.dirk.nl/offers%2Ffd8f9ce3-1453-47a7-9de7-bcffa2123626.png",
+        "name": "Leffe Blond of Bruin 0.0",
+        "category": "Dranken, sap, koffie & thee",
+        "hasProductLink": false,
+        "url": null,
+        "image": "https://web-fileserver.dirk.nl/offers%2Ffd8f9ce3-1453-47a7-9de7-bcffa2123626.png?width=190",
+        "recognized": false,
+        "reason": "Actie zonder productlink; prijs nog niet gevalideerd",
+        "sample": "6-PACK van 5.99 - 7.65 3 49 Leffe Blond of Bruin 0.0"
+      },
+      {
+        "key": "unlinked:https://web-fileserver.dirk.nl/offers%2F054f77e4-08f9-4c32-bdba-262bc36fc26a.png",
+        "name": "Silvo kruidenmolen",
+        "category": "Dranken, sap, koffie & thee",
+        "hasProductLink": false,
+        "url": null,
+        "image": "https://web-fileserver.dirk.nl/offers%2F054f77e4-08f9-4c32-bdba-262bc36fc26a.png?width=190",
+        "recognized": false,
+        "reason": "Actie zonder productlink; prijs nog niet gevalideerd",
+        "sample": "Voorraadkast van 1.79 - 3.39 1 39 Silvo kruidenmolen Molen 24 - 71 gram. EXTREEM GOEDKOOP van 2.05 - 2.15 99 Remia tafelsaus Statube 300 ml. van 3.49 1 99 Wijko Satesaus kant en klaar 520 g van 3.29 - 4.19 2 39 Hellmann's of Calvé mayonaise Knijpfles"
+      },
+      {
+        "key": "unlinked:https://web-fileserver.dirk.nl/offers%2F75b2d2f5-46bb-4d4a-aa85-9c2f5d992e2a.png",
+        "name": "Remia tafelsaus",
+        "category": "Dranken, sap, koffie & thee",
+        "hasProductLink": false,
+        "url": null,
+        "image": "https://web-fileserver.dirk.nl/offers%2F75b2d2f5-46bb-4d4a-aa85-9c2f5d992e2a.png?width=190",
+        "recognized": false,
+        "reason": "Actie zonder productlink; prijs nog niet gevalideerd",
+        "sample": "Voorraadkast van 1.79 - 3.39 1 39 Silvo kruidenmolen Molen 24 - 71 gram. EXTREEM GOEDKOOP van 2.05 - 2.15 99 Remia tafelsaus Statube 300 ml. van 3.49 1 99 Wijko Satesaus kant en klaar 520 g van 3.29 - 4.19 2 39 Hellmann's of Calvé mayonaise Knijpfles"
+      },
+      {
+        "key": "unlinked:https://web-fileserver.dirk.nl/offers%2Fa01cff22-2ff2-46cc-8e6b-86c11e5e29c8.png",
+        "name": "Hellmann's of Calvé mayonaise",
+        "category": "Dranken, sap, koffie & thee",
+        "hasProductLink": false,
+        "url": null,
+        "image": "https://web-fileserver.dirk.nl/offers%2Fa01cff22-2ff2-46cc-8e6b-86c11e5e29c8.png?width=190",
+        "recognized": false,
+        "reason": "Actie zonder productlink; prijs nog niet gevalideerd",
+        "sample": "Voorraadkast van 1.79 - 3.39 1 39 Silvo kruidenmolen Molen 24 - 71 gram. EXTREEM GOEDKOOP van 2.05 - 2.15 99 Remia tafelsaus Statube 300 ml. van 3.49 1 99 Wijko Satesaus kant en klaar 520 g van 3.29 - 4.19 2 39 Hellmann's of Calvé mayonaise Knijpfles"
+      },
+      {
+        "key": "unlinked:https://web-fileserver.dirk.nl/offers%2F8eec1b5c-d8f9-4778-a36f-c2d0b5d08d06.png",
+        "name": "Bertolli olijfolie",
+        "category": "Dranken, sap, koffie & thee",
+        "hasProductLink": false,
+        "url": null,
+        "image": "https://web-fileserver.dirk.nl/offers%2F8eec1b5c-d8f9-4778-a36f-c2d0b5d08d06.png?width=190",
+        "recognized": false,
+        "reason": "Actie zonder productlink; prijs nog niet gevalideerd",
+        "sample": "Voorraadkast van 1.79 - 3.39 1 39 Silvo kruidenmolen Molen 24 - 71 gram. EXTREEM GOEDKOOP van 2.05 - 2.15 99 Remia tafelsaus Statube 300 ml. van 3.49 1 99 Wijko Satesaus kant en klaar 520 g van 3.29 - 4.19 2 39 Hellmann's of Calvé mayonaise Knijpfles"
+      },
+      {
+        "key": "unlinked:https://web-fileserver.dirk.nl/offers%2Ffeba9c2a-9c7e-4b46-97f7-3214a6f974e5.png",
+        "name": "Kellogg's ontbijtgranen",
+        "category": "Dranken, sap, koffie & thee",
+        "hasProductLink": false,
+        "url": null,
+        "image": "https://web-fileserver.dirk.nl/offers%2Ffeba9c2a-9c7e-4b46-97f7-3214a6f974e5.png?width=190",
+        "recognized": false,
+        "reason": "Actie zonder productlink; prijs nog niet gevalideerd",
+        "sample": "Voorraadkast van 1.79 - 3.39 1 39 Silvo kruidenmolen Molen 24 - 71 gram. EXTREEM GOEDKOOP van 2.05 - 2.15 99 Remia tafelsaus Statube 300 ml. van 3.49 1 99 Wijko Satesaus kant en klaar 520 g van 3.29 - 4.19 2 39 Hellmann's of Calvé mayonaise Knijpfles"
+      },
+      {
+        "key": "unlinked:https://web-fileserver.dirk.nl/offers%2Ff08486d3-73d1-4f84-b2fd-6bc1be0f9c47.png",
+        "name": "Hero dessertsaus",
+        "category": "Dranken, sap, koffie & thee",
+        "hasProductLink": false,
+        "url": null,
+        "image": "https://web-fileserver.dirk.nl/offers%2Ff08486d3-73d1-4f84-b2fd-6bc1be0f9c47.png?width=190",
+        "recognized": false,
+        "reason": "Actie zonder productlink; prijs nog niet gevalideerd",
+        "sample": "Voorraadkast van 1.79 - 3.39 1 39 Silvo kruidenmolen Molen 24 - 71 gram. EXTREEM GOEDKOOP van 2.05 - 2.15 99 Remia tafelsaus Statube 300 ml. van 3.49 1 99 Wijko Satesaus kant en klaar 520 g van 3.29 - 4.19 2 39 Hellmann's of Calvé mayonaise Knijpfles"
+      },
+      {
+        "key": "unlinked:https://web-fileserver.dirk.nl/offers%2F3e8cd627-bfc7-4fd7-8358-6470201aa84f.png",
+        "name": "Westland salade",
+        "category": "Voorraadkast",
+        "hasProductLink": false,
+        "url": null,
+        "image": "https://web-fileserver.dirk.nl/offers%2F3e8cd627-bfc7-4fd7-8358-6470201aa84f.png?width=190",
+        "recognized": false,
+        "reason": "Actie zonder productlink; prijs nog niet gevalideerd",
+        "sample": "Maaltijden, salades & tapas 600 GRAM 2 99 Westland salade Per schaal. OP=OP 2 49 Mediterraneo breekbrood Per stuk 215 gram. OP=OP 2 99 Verse quiche Per stuk 300 gram. OP=OP 2 49 Van 't Huijs Hartige taart Per stuk 250 gram. OP=OP van 1.99 1 69 Bits &"
+      },
+      {
+        "key": "unlinked:https://web-fileserver.dirk.nl/offers%2F666d677f-8232-4e96-8453-2b80d0a6e885.png",
+        "name": "Mediterraneo breekbrood",
+        "category": "Voorraadkast",
+        "hasProductLink": false,
+        "url": null,
+        "image": "https://web-fileserver.dirk.nl/offers%2F666d677f-8232-4e96-8453-2b80d0a6e885.png?width=190",
+        "recognized": false,
+        "reason": "Actie zonder productlink; prijs nog niet gevalideerd",
+        "sample": "Maaltijden, salades & tapas 600 GRAM 2 99 Westland salade Per schaal. OP=OP 2 49 Mediterraneo breekbrood Per stuk 215 gram. OP=OP 2 99 Verse quiche Per stuk 300 gram. OP=OP 2 49 Van 't Huijs Hartige taart Per stuk 250 gram. OP=OP van 1.99 1 69 Bits &"
+      },
+      {
+        "key": "unlinked:https://web-fileserver.dirk.nl/offers%2F8979bcfa-601b-46fc-b24f-1bebccbe473d.png",
+        "name": "Verse quiche",
+        "category": "Voorraadkast",
+        "hasProductLink": false,
+        "url": null,
+        "image": "https://web-fileserver.dirk.nl/offers%2F8979bcfa-601b-46fc-b24f-1bebccbe473d.png?width=190",
+        "recognized": false,
+        "reason": "Actie zonder productlink; prijs nog niet gevalideerd",
+        "sample": "Maaltijden, salades & tapas 600 GRAM 2 99 Westland salade Per schaal. OP=OP 2 49 Mediterraneo breekbrood Per stuk 215 gram. OP=OP 2 99 Verse quiche Per stuk 300 gram. OP=OP 2 49 Van 't Huijs Hartige taart Per stuk 250 gram. OP=OP van 1.99 1 69 Bits &"
+      },
+      {
+        "key": "unlinked:https://web-fileserver.dirk.nl/offers%2F77c50ff3-2740-4f0a-aa74-68093cc25e55.png",
+        "name": "Van 't Huijs Hartige taart",
+        "category": "Voorraadkast",
+        "hasProductLink": false,
+        "url": null,
+        "image": "https://web-fileserver.dirk.nl/offers%2F77c50ff3-2740-4f0a-aa74-68093cc25e55.png?width=190",
+        "recognized": false,
+        "reason": "Actie zonder productlink; prijs nog niet gevalideerd",
+        "sample": "Maaltijden, salades & tapas 600 GRAM 2 99 Westland salade Per schaal. OP=OP 2 49 Mediterraneo breekbrood Per stuk 215 gram. OP=OP 2 99 Verse quiche Per stuk 300 gram. OP=OP 2 49 Van 't Huijs Hartige taart Per stuk 250 gram. OP=OP van 1.99 1 69 Bits &"
+      },
+      {
+        "key": "unlinked:https://web-fileserver.dirk.nl/offers%2Ffc6196b7-5943-479d-a279-acc39eab9aef.png",
+        "name": "Bits & Bites Tapas",
+        "category": "Voorraadkast",
+        "hasProductLink": false,
+        "url": null,
+        "image": "https://web-fileserver.dirk.nl/offers%2Ffc6196b7-5943-479d-a279-acc39eab9aef.png?width=190",
+        "recognized": false,
+        "reason": "Actie zonder productlink; prijs nog niet gevalideerd",
+        "sample": "Maaltijden, salades & tapas 600 GRAM 2 99 Westland salade Per schaal. OP=OP 2 49 Mediterraneo breekbrood Per stuk 215 gram. OP=OP 2 99 Verse quiche Per stuk 300 gram. OP=OP 2 49 Van 't Huijs Hartige taart Per stuk 250 gram. OP=OP van 1.99 1 69 Bits &"
+      },
+      {
+        "key": "unlinked:https://web-fileserver.dirk.nl/offers%2F1e594a7a-da45-468b-9c69-ae6de03871a9.png",
+        "name": "1 de Beste Verse salade",
+        "category": "Voorraadkast",
+        "hasProductLink": false,
+        "url": null,
+        "image": "https://web-fileserver.dirk.nl/offers%2F1e594a7a-da45-468b-9c69-ae6de03871a9.png?width=190",
+        "recognized": false,
+        "reason": "Actie zonder productlink; prijs nog niet gevalideerd",
+        "sample": "Maaltijden, salades & tapas 600 GRAM 2 99 Westland salade Per schaal. OP=OP 2 49 Mediterraneo breekbrood Per stuk 215 gram. OP=OP 2 99 Verse quiche Per stuk 300 gram. OP=OP 2 49 Van 't Huijs Hartige taart Per stuk 250 gram. OP=OP van 1.99 1 69 Bits &"
+      },
+      {
+        "key": "unlinked:https://web-fileserver.dirk.nl/offers%2Ff3a4b1f1-bb8c-48bd-bc79-d90c3d4eb5a9.png",
+        "name": "Cerrillo fuet worst",
+        "category": "Voorraadkast",
+        "hasProductLink": false,
+        "url": null,
+        "image": "https://web-fileserver.dirk.nl/offers%2Ff3a4b1f1-bb8c-48bd-bc79-d90c3d4eb5a9.png?width=190",
+        "recognized": false,
+        "reason": "Actie zonder productlink; prijs nog niet gevalideerd",
+        "sample": "Maaltijden, salades & tapas 600 GRAM 2 99 Westland salade Per schaal. OP=OP 2 49 Mediterraneo breekbrood Per stuk 215 gram. OP=OP 2 99 Verse quiche Per stuk 300 gram. OP=OP 2 49 Van 't Huijs Hartige taart Per stuk 250 gram. OP=OP van 1.99 1 69 Bits &"
+      },
+      {
+        "key": "unlinked:https://web-fileserver.dirk.nl/offers%2F3d6ff8cb-2a93-4c3b-a5cc-d6b65355df8e.png",
+        "name": "Unox soep",
+        "category": "Voorraadkast",
+        "hasProductLink": false,
+        "url": null,
+        "image": "https://web-fileserver.dirk.nl/offers%2F3d6ff8cb-2a93-4c3b-a5cc-d6b65355df8e.png?width=190",
+        "recognized": false,
+        "reason": "Actie zonder productlink; prijs nog niet gevalideerd",
+        "sample": "Maaltijden, salades & tapas 600 GRAM 2 99 Westland salade Per schaal. OP=OP 2 49 Mediterraneo breekbrood Per stuk 215 gram. OP=OP 2 99 Verse quiche Per stuk 300 gram. OP=OP 2 49 Van 't Huijs Hartige taart Per stuk 250 gram. OP=OP van 1.99 1 69 Bits &"
+      },
+      {
+        "key": "unlinked:https://web-fileserver.dirk.nl/offers%2F9c1a12d7-1cd2-4161-9f0d-6e8fcdec05b8.png",
+        "name": "Van 't Huijs Garnalen",
+        "category": "Maaltijden, salades & tapas",
+        "hasProductLink": false,
+        "url": null,
+        "image": "https://web-fileserver.dirk.nl/offers%2F9c1a12d7-1cd2-4161-9f0d-6e8fcdec05b8.png?width=190",
+        "recognized": false,
+        "reason": "Actie zonder productlink; prijs nog niet gevalideerd",
+        "sample": "Diepvries 2 99 Van 't Huijs Garnalen Pak 200 gram. OP=OP van 2.49 - 2.89 1 99 Aviko Bistro Zak 600 of 750 gram. 2 99 Van 't Huijs Witte chocolade -of kaneelijs Bak 300 gram. OP=OP KERSTKRAKER van 4.39 - 6.65 2 99 Magnum handijs Pak 3, 4 of 6 stuks."
+      },
+      {
+        "key": "unlinked:https://web-fileserver.dirk.nl/offers%2F79cd2645-205b-4a1d-a956-9fdd3fe1b0fb.png",
+        "name": "Aviko Bistro",
+        "category": "Maaltijden, salades & tapas",
+        "hasProductLink": false,
+        "url": null,
+        "image": "https://web-fileserver.dirk.nl/offers%2F79cd2645-205b-4a1d-a956-9fdd3fe1b0fb.png?width=190",
+        "recognized": false,
+        "reason": "Actie zonder productlink; prijs nog niet gevalideerd",
+        "sample": "Diepvries 2 99 Van 't Huijs Garnalen Pak 200 gram. OP=OP van 2.49 - 2.89 1 99 Aviko Bistro Zak 600 of 750 gram. 2 99 Van 't Huijs Witte chocolade -of kaneelijs Bak 300 gram. OP=OP KERSTKRAKER van 4.39 - 6.65 2 99 Magnum handijs Pak 3, 4 of 6 stuks."
+      },
+      {
+        "key": "unlinked:https://web-fileserver.dirk.nl/offers%2Fdb4fddc5-1b09-4a41-b4c1-affeb3847847.png",
+        "name": "Van 't Huijs Witte chocolade -of kaneelijs",
+        "category": "Maaltijden, salades & tapas",
+        "hasProductLink": false,
+        "url": null,
+        "image": "https://web-fileserver.dirk.nl/offers%2Fdb4fddc5-1b09-4a41-b4c1-affeb3847847.png?width=190",
+        "recognized": false,
+        "reason": "Actie zonder productlink; prijs nog niet gevalideerd",
+        "sample": "Diepvries 2 99 Van 't Huijs Garnalen Pak 200 gram. OP=OP van 2.49 - 2.89 1 99 Aviko Bistro Zak 600 of 750 gram. 2 99 Van 't Huijs Witte chocolade -of kaneelijs Bak 300 gram. OP=OP KERSTKRAKER van 4.39 - 6.65 2 99 Magnum handijs Pak 3, 4 of 6 stuks."
+      },
+      {
+        "key": "unlinked:https://web-fileserver.dirk.nl/offers%2Fcfe73057-9781-48b1-8304-ce6f58a18348.png",
+        "name": "Magnum handijs",
+        "category": "Maaltijden, salades & tapas",
+        "hasProductLink": false,
+        "url": null,
+        "image": "https://web-fileserver.dirk.nl/offers%2Fcfe73057-9781-48b1-8304-ce6f58a18348.png?width=190",
+        "recognized": false,
+        "reason": "Actie zonder productlink; prijs nog niet gevalideerd",
+        "sample": "Diepvries 2 99 Van 't Huijs Garnalen Pak 200 gram. OP=OP van 2.49 - 2.89 1 99 Aviko Bistro Zak 600 of 750 gram. 2 99 Van 't Huijs Witte chocolade -of kaneelijs Bak 300 gram. OP=OP KERSTKRAKER van 4.39 - 6.65 2 99 Magnum handijs Pak 3, 4 of 6 stuks."
+      },
+      {
+        "key": "unlinked:https://web-fileserver.dirk.nl/offers%2Ff2b58467-00d6-478f-93e7-312bc35e38a7.png",
+        "name": "Elmex tandpasta",
+        "category": "Diepvries",
+        "hasProductLink": false,
+        "url": null,
+        "image": "https://web-fileserver.dirk.nl/offers%2Ff2b58467-00d6-478f-93e7-312bc35e38a7.png?width=190",
+        "recognized": false,
+        "reason": "Actie zonder productlink; prijs nog niet gevalideerd",
+        "sample": "Kind & drogisterij van 3.19 - 6.49 2 49 Elmex tandpasta Tube 75 ml."
+      },
+      {
+        "key": "unlinked:https://web-fileserver.dirk.nl/offers%2F9ef5bfdf-03b8-4573-a37b-02922b6e5deb.png",
+        "name": "Dettol reiniger",
+        "category": "Huishoud & huisdieren",
+        "hasProductLink": false,
+        "url": null,
+        "image": "https://web-fileserver.dirk.nl/offers%2F9ef5bfdf-03b8-4573-a37b-02922b6e5deb.png?width=190",
+        "recognized": false,
+        "reason": "Actie zonder productlink; prijs nog niet gevalideerd",
+        "sample": "van 3.85 - 4.29 1 99 Dettol reiniger Pak 72 stuks of flacon 500 ml. OP=OP"
+      },
+      {
+        "key": "unlinked:https://web-fileserver.dirk.nl/offers%2F3609f92a-6842-496e-8e0f-64ed5e001579.png",
+        "name": "Vanish Oxi Action",
+        "category": "Huishoud & huisdieren",
+        "hasProductLink": false,
+        "url": null,
+        "image": "https://web-fileserver.dirk.nl/offers%2F3609f92a-6842-496e-8e0f-64ed5e001579.png?width=190",
+        "recognized": false,
+        "reason": "Actie zonder productlink; prijs nog niet gevalideerd",
+        "sample": "van 7.99 3 99 Vanish Oxi Action Pot 500 gram."
+      },
+      {
+        "key": "unlinked:https://web-fileserver.dirk.nl/offers%2Febc82e1a-e029-4f6c-a2a7-0384323f1c4d.png",
+        "name": "Ariel wasmiddel",
+        "category": "Huishoud & huisdieren",
+        "hasProductLink": false,
+        "url": null,
+        "image": "https://web-fileserver.dirk.nl/offers%2Febc82e1a-e029-4f6c-a2a7-0384323f1c4d.png?width=190",
+        "recognized": false,
+        "reason": "Actie zonder productlink; prijs nog niet gevalideerd",
+        "sample": "EXTREEM GOEDKOOP elders 32,99 - 34,99 9 99 Ariel wasmiddel Pods 44, poeder 40 of vloeibaar 50 wasbeurten. OP=OP"
+      },
+      {
+        "key": "unlinked:https://web-fileserver.dirk.nl/offers%2F76a71f6c-2f24-4b2b-a121-758fd4e4ca7a.png",
+        "name": "Vitakraft catsticks of liquid snack",
+        "category": "Huishoud & huisdieren",
+        "hasProductLink": false,
+        "url": null,
+        "image": "https://web-fileserver.dirk.nl/offers%2F76a71f6c-2f24-4b2b-a121-758fd4e4ca7a.png?width=190",
+        "recognized": false,
+        "reason": "Actie zonder productlink; prijs nog niet gevalideerd",
+        "sample": "van 2.59 - 3.15 1 99 Vitakraft catsticks of liquid snack Pak 5 of 6 stuks."
+      },
+      {
+        "key": "unlinked:https://web-fileserver.dirk.nl/offers%2F8ec33b1b-8587-4810-ac3e-9ffbd48b52b3.png",
+        "name": "Page vochtig toiletpapier",
+        "category": "Huishoud & huisdieren",
+        "hasProductLink": false,
+        "url": null,
+        "image": "https://web-fileserver.dirk.nl/offers%2F8ec33b1b-8587-4810-ac3e-9ffbd48b52b3.png?width=190",
+        "recognized": false,
+        "reason": "Actie zonder productlink; prijs nog niet gevalideerd",
+        "sample": "STUNTPRIJS van 1.92 - 2.19 99 Page vochtig toiletpapier Pak 38 stuks."
+      },
+      {
+        "key": "unlinked:https://web-fileserver.dirk.nl/offers%2F745bc2c2-a91f-453d-8822-64a2e444b109.png",
+        "name": "Lenor wasverzachter",
+        "category": "Huishoud & huisdieren",
+        "hasProductLink": false,
+        "url": null,
+        "image": "https://web-fileserver.dirk.nl/offers%2F745bc2c2-a91f-453d-8822-64a2e444b109.png?width=190",
+        "recognized": false,
+        "reason": "Actie zonder productlink; prijs nog niet gevalideerd",
+        "sample": "elders 10,99 3 99 Lenor wasverzachter Flacon 59 wasbeurten. OP=OP"
+      },
+      {
+        "key": "unlinked:https://web-fileserver.dirk.nl/offers%2Fd9b476ec-4285-43b0-aaf3-532ac1d96f87.png",
+        "name": "Sun vaatwas",
+        "category": "Huishoud & huisdieren",
+        "hasProductLink": false,
+        "url": null,
+        "image": "https://web-fileserver.dirk.nl/offers%2Fd9b476ec-4285-43b0-aaf3-532ac1d96f87.png?width=190",
+        "recognized": false,
+        "reason": "Actie zonder productlink; prijs nog niet gevalideerd",
+        "sample": "PRIJSDOORBRAAK elders 21,99 - 24,19 5 99 Sun vaatwas Zak 34 stuks. OP=OP"
+      },
+      {
+        "key": "unlinked:https://web-fileserver.dirk.nl/offers%2Fa3c1cf5c-aefe-40b0-ae29-f3ddeca50e7c.png",
+        "name": "Bolsius rustieke kaars",
+        "category": "Huishoud & huisdieren",
+        "hasProductLink": false,
+        "url": null,
+        "image": "https://web-fileserver.dirk.nl/offers%2Fa3c1cf5c-aefe-40b0-ae29-f3ddeca50e7c.png?width=190",
+        "recognized": false,
+        "reason": "Actie zonder productlink; prijs nog niet gevalideerd",
+        "sample": "2 49 Bolsius rustieke kaars Hoogte 15 cm. OP=OP"
+      },
+      {
+        "key": "unlinked:https://web-fileserver.dirk.nl/offers%2Ffe127abd-b705-46b5-8c46-bd12220e825e.png",
+        "name": "1 de Beste Cashewnoten",
+        "category": "Huishoud & huisdieren",
+        "hasProductLink": false,
+        "url": null,
+        "image": "https://web-fileserver.dirk.nl/offers%2Ffe127abd-b705-46b5-8c46-bd12220e825e.png?width=190",
+        "recognized": false,
+        "reason": "Actie zonder productlink; prijs nog niet gevalideerd",
+        "sample": "Snacks & snoep van 3.19 1 99 1 de Beste Cashewnoten Kuip 170 gram. 1 49 Euro Patisserie Roomboter mini kaasstengels met zaden 100 g van 2.09 - 2.95 1 99 Duyvis Zak 275 gram. KERSTSTUNT 99 Lonka Soft nougat pinda vruchten 170 g van 1.99 - 2.19 1 49 LU"
+      },
+      {
+        "key": "unlinked:https://web-fileserver.dirk.nl/offers%2Fd008ff63-cba0-424b-921d-d57cdebbe045.png",
+        "name": "Duyvis",
+        "category": "Huishoud & huisdieren",
+        "hasProductLink": false,
+        "url": null,
+        "image": "https://web-fileserver.dirk.nl/offers%2Fd008ff63-cba0-424b-921d-d57cdebbe045.png?width=190",
+        "recognized": false,
+        "reason": "Actie zonder productlink; prijs nog niet gevalideerd",
+        "sample": "Snacks & snoep van 3.19 1 99 1 de Beste Cashewnoten Kuip 170 gram. 1 49 Euro Patisserie Roomboter mini kaasstengels met zaden 100 g van 2.09 - 2.95 1 99 Duyvis Zak 275 gram. KERSTSTUNT 99 Lonka Soft nougat pinda vruchten 170 g van 1.99 - 2.19 1 49 LU"
+      },
+      {
+        "key": "unlinked:https://web-fileserver.dirk.nl/offers%2F34eec5ba-5754-4941-bc62-3ba399e1b8bc.png",
+        "name": "Lay's Sensations of Gourmet",
+        "category": "Huishoud & huisdieren",
+        "hasProductLink": false,
+        "url": null,
+        "image": "https://web-fileserver.dirk.nl/offers%2F34eec5ba-5754-4941-bc62-3ba399e1b8bc.png?width=190",
+        "recognized": false,
+        "reason": "Actie zonder productlink; prijs nog niet gevalideerd",
+        "sample": "Snacks & snoep van 3.19 1 99 1 de Beste Cashewnoten Kuip 170 gram. 1 49 Euro Patisserie Roomboter mini kaasstengels met zaden 100 g van 2.09 - 2.95 1 99 Duyvis Zak 275 gram. KERSTSTUNT 99 Lonka Soft nougat pinda vruchten 170 g van 1.99 - 2.19 1 49 LU"
+      }
+    ]
   },
   "status": {
     "Dirk": "77 aanbiedingen herkend; einddatum 2026-12-26",

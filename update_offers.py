@@ -200,6 +200,38 @@ def inventory(html, parsed_offers):
     }
 
 
+def parse_unlinked(candidate, valid_until):
+    """Turn an audited, unlinked Dirk offer tile into a priced group offer.
+
+    The sample must have a price immediately before the product/offer name.
+    Never infer a discount or expand an 'of' group into separate products.
+    """
+    if candidate.get('hasProductLink') or not candidate.get('image'):
+        return None
+    name=clean(candidate.get('name'))
+    text=re.sub(r'\s+',' ',candidate.get('sample','')).strip()
+    if not name or not text:
+        return None
+    match=re.search(re.escape(name),text,re.I)
+    if not match:
+        return None
+    prefix=text[:match.start()].strip()
+    price,old=parse_price_prefix(prefix)
+    if not price or (old is None and price>15):
+        return None
+    # The original image URL identifies a promotion even without a product URL.
+    key='dirk-group:'+candidate['image'].split('?')[0]
+    suffix=text[match.end():].strip()
+    return {
+        'id':key,'name':name,'brand':'','size':suffix[:100],
+        'store':'Dirk','cat':candidate.get('category') or 'Overig',
+        'price':price,'old':old,'image':candidate['image'],
+        'url':BASE+'/aanbiedingen',
+        'deal':'Groepsaanbieding / meerdere varianten' if re.search(r'\bof\b',name,re.I) else ('Actieprijs' if old else 'Aanbieding zonder normale prijs'),
+        'validFrom':None,'validUntil':valid_until
+    }
+
+
 def main():
  now=dt.datetime.now(dt.timezone.utc)
  session=requests.Session();session.headers.update({'User-Agent':'Mozilla/5.0'})
@@ -213,9 +245,24 @@ def main():
     status[url]='Pagina gecontroleerd; toekomstige acties niet toegevoegd ('+str(len(items))+')'
     continue
    audit=inventory(r.text,items)
-   for p in items:offers[p['id']]=p
+   extra=[]
+   for candidate in audit['unrecognized']:
+    offer=parse_unlinked(candidate,until)
+    if offer:extra.append(offer)
+   for p in items+extra:offers[p['id']]=p
+   audit['unlinkedRecognizedCount']=len(extra)
+   audit['unlinkedStillUnrecognizedCount']=audit['unlinkedCount']-len(extra)
+   accepted={o['id'].removeprefix('dirk-group:') for o in extra}
+   audit['unrecognized']=[x for x in audit['unrecognized'] if x['image'].split('?')[0] not in accepted]
+   audit['recognizedCount']+=len(extra)
+   audit['unrecognizedCount']-=len(extra)
+   for offer in extra:
+    cat=audit['byCategory'].get(offer['cat'])
+    if cat:
+     cat['recognized']+=1
+     cat['unrecognized']-=1
    periods[url]=until
-   status[url]=f'{len(items)} aanbiedingen herkend; einddatum {until or "onbekend"}'
+   status[url]=f'{len(items)} productaanbiedingen + {len(extra)} aanbiedingen zonder productlink; einddatum {until or "onbekend"}'
   except requests.RequestException as e:status[url]='Ophalen mislukt: '+type(e).__name__
  data={'updatedAt':now.isoformat(),'offers':list(offers.values()),'sources':{'Dirk':PAGES[0]},'audit':audit,'status':{'Dirk':status.get(PAGES[0],'Niet gecontroleerd'),'details':status},'note':'Aanbiedingen zonder oude prijs hebben old=null. Geldigheid alleen indien herkenbaar op bronpagina; controleer prijzen bij Dirk.'}
  OUT.write_text(json.dumps(data,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')

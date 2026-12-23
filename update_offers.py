@@ -13,6 +13,7 @@ from bs4 import BeautifulSoup
 BASE='https://www.dirk.nl'
 PAGES=[BASE+'/aanbiedingen',BASE+'/aanbiedingen/vanaf-woensdag',BASE+'/aanbiedingen/vanaf-zondag']
 OUT=Path(__file__).with_name('offers.json')
+REPORT=Path(__file__).with_name('validation.json')
 MONTHS={'januari':1,'februari':2,'maart':3,'april':4,'mei':5,'juni':6,'juli':7,'augustus':8,'september':9,'oktober':10,'november':11,'december':12}
 ACTION=re.compile(r'\b(?:actie|aanbieding|feestprijs|stuntprijs|extreem goedkoop|korting|gratis|voor|van|weekend|op=op|kanskoop|per stuk|per kilo)\b',re.I)
 OLDNEW=re.compile(r'\bvan\s+(\d{1,3}[.,]\d{2})(?:\s*-\s*\d{1,3}[.,]\d{2})?\s+(?:(\d{1,3})\s+)?(\d{2})(?!\d)',re.I)
@@ -257,6 +258,52 @@ def parse_unlinked(candidate, valid_until):
     }
 
 
+def quality_check(offers, audit, previous, now, source_ok):
+    """Validate before publication; return accepted offers and a readable report."""
+    problems=[];warnings=[];accepted=[];seen=set()
+    for item in offers:
+        reasons=[]
+        ident=str(item.get('id') or '').strip()
+        name=str(item.get('name') or '').strip()
+        try:
+            price=float(item.get('price'))
+        except (ValueError,TypeError):price=0
+        old=item.get('old')
+        try:old=float(old) if old is not None else None
+        except (ValueError,TypeError):old=-1
+        if not ident or ident in seen:reasons.append('dubbel of ontbrekend ID')
+        if len(name)<3 or len(name)>160:reasons.append('ongeldige productnaam')
+        if not 0.05<=price<=250:reasons.append('onwaarschijnlijke actieprijs')
+        if old is not None and (old<=price or old>500):reasons.append('ongeldige normale prijs')
+        if not item.get('image'):warnings.append({'id':ident,'warning':'productfoto ontbreekt'})
+        until=item.get('validUntil')
+        if until:
+            try:
+                if dt.date.fromisoformat(until)<now.date():reasons.append('aanbieding verlopen')
+            except ValueError:reasons.append('ongeldige einddatum')
+        else:warnings.append({'id':ident,'warning':'einddatum onbekend'})
+        if reasons:problems.append({'id':ident,'name':name,'reasons':reasons})
+        else:accepted.append(item);seen.add(ident)
+    previous_count=len(previous.get('offers',[])) if isinstance(previous,dict) else 0
+    new_count=len(accepted)
+    blocked=[]
+    if not source_ok:blocked.append('Dirk-bron kon niet worden opgehaald')
+    if new_count==0:blocked.append('geen geldige aanbiedingen gevonden')
+    if previous_count>=30 and new_count<previous_count*0.6:
+        blocked.append(f'grote daling: {previous_count} naar {new_count} aanbiedingen (>40%)')
+    if audit and audit.get('candidateCount',0)>=30 and new_count<audit['candidateCount']*0.6:
+        blocked.append('minder dan 60% van de gevonden kandidaten gevalideerd')
+    return accepted,{
+        'checkedAt':now.isoformat(),'sourceAvailable':source_ok,
+        'candidateCount':audit.get('candidateCount') if audit else None,
+        'previousPublishedCount':previous_count,'rawOfferCount':len(offers),
+        'acceptedCount':new_count,'rejectedCount':len(problems),
+        'rejected':problems,'warnings':warnings[:100],
+        'blocked':bool(blocked),'blockReasons':blocked,
+        'publication':'blocked' if blocked else 'approved'
+    }
+
+
 def main():
  now=dt.datetime.now(dt.timezone.utc)
  session=requests.Session();session.headers.update({'User-Agent':'Mozilla/5.0'})
@@ -290,7 +337,18 @@ def main():
    status[url]=f'{len(items)} productaanbiedingen + {len(extra)} aanbiedingen zonder productlink; einddatum {until or "onbekend"}'
   except requests.RequestException as e:status[url]='Ophalen mislukt: '+type(e).__name__
  data={'updatedAt':now.isoformat(),'offers':list(offers.values()),'sources':{'Dirk':PAGES[0]},'audit':audit,'status':{'Dirk':status.get(PAGES[0],'Niet gecontroleerd'),'details':status},'note':'Aanbiedingen zonder oude prijs hebben old=null. Geldigheid alleen indien herkenbaar op bronpagina; controleer prijzen bij Dirk.'}
- OUT.write_text(json.dumps(data,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+ # Keep the last good offers.json if validation detects a broken scrape.
+ try:
+  previous=json.loads(OUT.read_text(encoding='utf-8')) if OUT.exists() else {}
+ except (OSError,ValueError):previous={}
+ accepted,report=quality_check(data['offers'],audit,previous,now,PAGES[0] in status and not status[PAGES[0]].startswith('Ophalen mislukt'))
+ REPORT.write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+ if report['blocked']:
+  print('PUBLICATIE GEBLOKKEERD:', '; '.join(report['blockReasons']))
+ else:
+  data['offers']=accepted
+  data['quality']={'acceptedCount':report['acceptedCount'],'rejectedCount':report['rejectedCount']}
+  OUT.write_text(json.dumps(data,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
  print(data['status']['Dirk'])
  if audit:print('INVENTARISATIE:',audit['candidateCount'],'kandidaten,',audit['unrecognizedCount'],'nog niet herkend,',audit['unlinkedCount'],'zonder productlink')
 if __name__=='__main__':main()

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T11:30:46.790719+00:00",
+  "updatedAt": "2026-12-23T11:36:40.805570+00:00",
   "offers": [
     {
       "id": "https://www.dirk.nl/boodschappen/aardappelen-groente-fruit/groente/1%20de%20beste%20gesneden%20champignons/103735",
@@ -2509,5 +2509,9 @@
       "https://www.dirk.nl/aanbiedingen/vanaf-zondag": "Ophalen mislukt: HTTPError"
     }
   },
-  "note": "Aanbiedingen zonder oude prijs hebben old=null. Geldigheid alleen indien herkenbaar op bronpagina; controleer prijzen bij Dirk."
+  "note": "Aanbiedingen zonder oude prijs hebben old=null. Geldigheid alleen indien herkenbaar op bronpagina; controleer prijzen bij Dirk.",
+  "quality": {
+    "acceptedCount": 162,
+    "rejectedCount": 0
+  }
 }

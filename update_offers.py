@@ -165,22 +165,47 @@ def inventory(html, parsed_offers):
             'sample':card.get_text(' ',strip=True)[:250]
         }
 
+    def unlinked_tile(img):
+        """Select the smallest card containing this image and its own price/name.
+
+        Refuse category-sized containers with several offer images.
+        """
+        alt=clean(img.get('alt',''))
+        node=img
+        for _ in range(9):
+            node=node.parent
+            if node is None or node.name in ('body','html'):
+                break
+            text=' '.join(node.stripped_strings)
+            if len(text)>650:
+                break
+            pictures=[im for im in node.find_all('img') if image(im) and re.search(r'offers(?:%2f|/)',image(im),re.I)]
+            if len(pictures)>1:
+                break
+            if alt and alt.casefold() not in text.casefold():
+                continue
+            if alt:
+                m=re.search(re.escape(alt),text,re.I)
+                if m and parse_price_prefix(text[:m.start()])[0] is not None:
+                    return node,text
+        return None,''
+
     # Offer images without a product URL are often grouped or promotional deals.
     for img in soup.find_all('img'):
         src=image(img)
         if not src or not re.search(r'offers(?:%2f|/)',src,re.I):continue
         if img.find_parent('a',href=re.compile('/boodschappen/')):continue
-        card=tile(img)
-        text=card.get_text(' ',strip=True)
+        card,text=unlinked_tile(img)
         name=clean(img.get('alt','')) or clean(text[:100])
         if not name and not text:continue
         key='unlinked:'+src.split('?')[0]
         if key in candidates:continue
         candidates[key]={
-            'key':key,'name':name[:160],'category':category_for(card),
+            'key':key,'name':name[:160],'category':category_for(card or img),
             'hasProductLink':False,'url':None,'image':src,
             'recognized':False,'reason':'Actie zonder productlink; prijs nog niet gevalideerd',
-            'sample':text[:250]
+            'sample':text[:500],
+            'cardLocated':card is not None
         }
 
     categories={}

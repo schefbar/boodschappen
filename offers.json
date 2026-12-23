@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T11:37:01.335390+00:00",
+  "updatedAt": "2026-12-23T07:34:16.460090+00:00",
   "offers": [
     {
       "id": "https://www.dirk.nl/boodschappen/aardappelen-groente-fruit/groente/1%20de%20beste%20gesneden%20champignons/103735",
@@ -160,7 +160,7 @@
       "cat": "Overig",
       "price": 1.99,
       "old": 2.29,
-      "image": "https://web-fileserver.dirk.nl/artikelen%2F248060_2026-12-22_03-01-44-802_cf3baaa8-23d4-435b-8588-96c23df49f07.png?width=190",
+      "image": "https://web-fileserver.dirk.nl/artikelen%2F248060_2026-12-23_03-02-16-566_c8ff758c-5afb-4f62-8d92-8dbed737f594.png?width=190",
       "url": "https://www.dirk.nl/boodschappen/aardappelen-groente-fruit/fruit/eat%20me%20avocado%20ready%20to%20eat/57949",
       "deal": "Actieprijs",
       "validFrom": null,
@@ -178,6 +178,21 @@
       "image": "https://web-fileserver.dirk.nl/artikelen%2F211822_1_435385_638723829541868822.png?width=190",
       "url": "https://www.dirk.nl/boodschappen/aardappelen-groente-fruit/fruit/1%20de%20beste%20perssinaasappelen%20verpakt/76555",
       "deal": "Actieprijs",
+      "validFrom": null,
+      "validUntil": "2026-12-26"
+    },
+    {
+      "id": "https://www.dirk.nl/boodschappen/aardappelen-groente-fruit/groente/gourmetgroenten/99889",
+      "name": "Gourmetgroenten",
+      "brand": "",
+      "size": "260 g",
+      "store": "Dirk",
+      "cat": "Overig",
+      "price": 2.49,
+      "old": null,
+      "image": "https://web-fileserver.dirk.nl/artikelen%2F458807_2026-12-20_03-05-57-573_97b09a08-0f45-4472-b88f-9cfc23dc3cae.png?width=190",
+      "url": "https://www.dirk.nl/boodschappen/aardappelen-groente-fruit/groente/gourmetgroenten/99889",
+      "deal": "Aanbieding, normale prijs niet vermeld",
       "validFrom": null,
       "validUntil": "2026-12-26"
     },
@@ -220,7 +235,7 @@
       "cat": "Overig",
       "price": 0.99,
       "old": 1.19,
-      "image": "https://web-fileserver.dirk.nl/artikelen%2F478209_2026-12-22_03-07-36-464_6eb2a18e-2cd4-4b66-8f27-9e0926078fe2.png?width=190",
+      "image": "https://web-fileserver.dirk.nl/artikelen%2F478209_2026-12-23_03-08-17-940_de57bba1-b976-449f-a508-126a5a708be4.png?width=190",
       "url": "https://www.dirk.nl/boodschappen/aardappelen-groente-fruit/groente/1%20de%20beste%20rode%20uien/116188",
       "deal": "Actieprijs",
       "validFrom": null,
@@ -235,7 +250,7 @@
       "cat": "Overig",
       "price": 5.99,
       "old": null,
-      "image": "https://web-fileserver.dirk.nl/artikelen%2F434152_2026-12-22_03-02-54-168_d20ab198-ff4d-49e3-b08c-4ede92f4d217.png?width=190",
+      "image": "https://web-fileserver.dirk.nl/artikelen%2F434152_2026-12-23_03-03-09-406_abe8afb7-edda-47b0-a48d-ace5f78808f2.png?width=190",
       "url": "https://www.dirk.nl/boodschappen/aardappelen-groente-fruit/fruit/kersen%20chili/75936",
       "deal": "Aanbieding, normale prijs niet vermeld",
       "validFrom": null,
@@ -310,7 +325,7 @@
       "cat": "Overig",
       "price": 3.79,
       "old": 3.99,
-      "image": "https://web-fileserver.dirk.nl/artikelen%2F420009_2026-12-22_03-07-24-471_88d09494-4195-474c-8d0a-29fcab860e06.png?width=190",
+      "image": "https://web-fileserver.dirk.nl/artikelen%2F420009_2026-12-23_03-08-19-464_da0744b5-70a0-47e8-bfd3-81e8a9448eda.png?width=190",
       "url": "https://www.dirk.nl/boodschappen/aardappelen-groente-fruit/gedroogd-fruit-noten/pijnboompitten/66225",
       "deal": "Actieprijs",
       "validFrom": null,
@@ -325,9 +340,24 @@
       "cat": "Overig",
       "price": 2.49,
       "old": 2.89,
-      "image": "https://web-fileserver.dirk.nl/artikelen%2F394551_2026-12-22_03-02-23-923_12aaa555-4739-47ba-a2e5-3362bc35b422.png?width=190",
+      "image": "https://web-fileserver.dirk.nl/artikelen%2F394551_2026-12-23_03-02-42-102_d6cbf46d-4127-40b5-bf26-74c81e1d15f8.png?width=190",
       "url": "https://www.dirk.nl/boodschappen/aardappelen-groente-fruit/groente/puntpaprika%20rood/41475",
       "deal": "Actieprijs",
+      "validFrom": null,
+      "validUntil": "2026-12-26"
+    },
+    {
+      "id": "https://www.dirk.nl/boodschappen/aardappelen-groente-fruit/fruit/kistje%20mandarijnen/4553",
+      "name": "Kistje mandarijnen",
+      "brand": "",
+      "size": "2,3 kg",
+      "store": "Dirk",
+      "cat": "Overig",
+      "price": 4.99,
+      "old": null,
+      "image": "https://web-fileserver.dirk.nl/artikelen%2F213535_1_268720_638995719500182302.png?width=190",
+      "url": "https://www.dirk.nl/boodschappen/aardappelen-groente-fruit/fruit/kistje%20mandarijnen/4553",
+      "deal": "Aanbieding, normale prijs niet vermeld",
       "validFrom": null,
       "validUntil": "2026-12-26"
     },
@@ -340,7 +370,7 @@
       "cat": "Overig",
       "price": 0.99,
       "old": 1.19,
-      "image": "https://web-fileserver.dirk.nl/artikelen%2F268607_2026-12-22_03-05-55-074_d3a5067d-8a80-4b2b-bfb7-6b4f1bbf247e.png?width=190",
+      "image": "https://web-fileserver.dirk.nl/artikelen%2F268607_2026-12-23_03-06-31-110_044d7c0d-71b9-463e-a5a6-2596ed8ffaa6.png?width=190",
       "url": "https://www.dirk.nl/boodschappen/aardappelen-groente-fruit/sla-verse-kruiden/1%20de%20beste%20mini%20romaine/4502",
       "deal": "Actieprijs",
       "validFrom": null,
@@ -482,6 +512,21 @@
       "validUntil": "2026-12-26"
     },
     {
+      "id": "https://www.dirk.nl/boodschappen/vlees-vis/overig-vlees-gevogelte/buytenlust%20hertenbiefstuk%202%20stuks/44218",
+      "name": "Buytenlust Hertenbiefstuk 2 stuks",
+      "brand": "",
+      "size": "200 GRAM",
+      "store": "Dirk",
+      "cat": "Overig",
+      "price": 5.99,
+      "old": null,
+      "image": "https://web-fileserver.dirk.nl/offers%2F7fe2bb08-db45-4671-bc53-628a80a7ed84.png?width=190",
+      "url": "https://www.dirk.nl/boodschappen/vlees-vis/overig-vlees-gevogelte/buytenlust%20hertenbiefstuk%202%20stuks/44218",
+      "deal": "Aanbieding, normale prijs niet vermeld",
+      "validFrom": null,
+      "validUntil": "2026-12-26"
+    },
+    {
       "id": "https://www.dirk.nl/boodschappen/vlees-vis/bbq-gourmet-fondue/biefstuk%202%20st/120649",
       "name": "Biefstuk 2 st.",
       "brand": "",
@@ -508,6 +553,21 @@
       "image": "https://web-fileserver.dirk.nl/offers%2F1a9a1679-ccdd-47c6-a03c-c68fb684d1f2.png?width=190",
       "url": "https://www.dirk.nl/boodschappen/vlees-vis/overig-vlees-gevogelte/buytenlust%20gerookte%20eendenborstfilet%20getrancheerd/44215",
       "deal": "Actieprijs",
+      "validFrom": null,
+      "validUntil": "2026-12-26"
+    },
+    {
+      "id": "https://www.dirk.nl/boodschappen/vlees-vis/vleeswaren/woorts%20ossenworst%20met%20truffelsmaak/113946",
+      "name": "Woorts Ossenworst met truffelsmaak",
+      "brand": "",
+      "size": "150 g",
+      "store": "Dirk",
+      "cat": "Overig",
+      "price": 2.49,
+      "old": null,
+      "image": "https://web-fileserver.dirk.nl/offers%2F3704a67d-16d8-4a10-b0c4-f1bed21b089d.png?width=190",
+      "url": "https://www.dirk.nl/boodschappen/vlees-vis/vleeswaren/woorts%20ossenworst%20met%20truffelsmaak/113946",
+      "deal": "Aanbieding, normale prijs niet vermeld",
       "validFrom": null,
       "validUntil": "2026-12-26"
     },
@@ -602,6 +662,21 @@
       "validUntil": "2026-12-26"
     },
     {
+      "id": "https://www.dirk.nl/boodschappen/vlees-vis/bbq-gourmet-fondue/van%20t%20huijs%20varkensfilet%20braadstuk/120354",
+      "name": "Van 't Huijs Varkensfilet braadstuk",
+      "brand": "",
+      "size": "600 g",
+      "store": "Dirk",
+      "cat": "Overig",
+      "price": 5.99,
+      "old": null,
+      "image": "https://web-fileserver.dirk.nl/offers%2Fd4309ca4-d939-4f1d-bc38-feef2a2f1077.png?width=190",
+      "url": "https://www.dirk.nl/boodschappen/vlees-vis/bbq-gourmet-fondue/van%20t%20huijs%20varkensfilet%20braadstuk/120354",
+      "deal": "Aanbieding, normale prijs niet vermeld",
+      "validFrom": null,
+      "validUntil": "2026-12-26"
+    },
+    {
       "id": "https://www.dirk.nl/boodschappen/vlees-vis/vis/hollandse%20garnalen/124648",
       "name": "Hollandse garnalen",
       "brand": "",
@@ -692,6 +767,36 @@
       "validUntil": "2026-12-26"
     },
     {
+      "id": "https://www.dirk.nl/boodschappen/brood-beleg-koek/brood/van%20t%20huijs%20partybroodjes%2015%20stuks/98247",
+      "name": "Van 't Huijs Partybroodjes 15 stuks",
+      "brand": "",
+      "size": "15 STUKS",
+      "store": "Dirk",
+      "cat": "Overig",
+      "price": 2.49,
+      "old": null,
+      "image": "https://web-fileserver.dirk.nl/offers%2Ff94efdd2-9682-43ad-8d1e-2833d32ebb11.png?width=190",
+      "url": "https://www.dirk.nl/boodschappen/brood-beleg-koek/brood/van%20t%20huijs%20partybroodjes%2015%20stuks/98247",
+      "deal": "Aanbieding, normale prijs niet vermeld",
+      "validFrom": null,
+      "validUntil": "2026-12-26"
+    },
+    {
+      "id": "https://www.dirk.nl/boodschappen/brood-beleg-koek/brood/vers%20mini%20mix%20bagel/118615",
+      "name": "Vers Mini mix bagel",
+      "brand": "",
+      "size": "6 Stuks",
+      "store": "Dirk",
+      "cat": "Overig",
+      "price": 1.99,
+      "old": null,
+      "image": "https://web-fileserver.dirk.nl/offers%2F365b2159-0755-4bfb-9d37-640a55e88450.png?width=190",
+      "url": "https://www.dirk.nl/boodschappen/brood-beleg-koek/brood/vers%20mini%20mix%20bagel/118615",
+      "deal": "Aanbieding, normale prijs niet vermeld",
+      "validFrom": null,
+      "validUntil": "2026-12-26"
+    },
+    {
       "id": "https://www.dirk.nl/boodschappen/brood-beleg-koek/brood/van%20t%20huijs%20feeststol%20met%20amandelspijs/110665",
       "name": "Van 't Huijs Feeststol met amandelspijs",
       "brand": "",
@@ -703,6 +808,51 @@
       "image": "https://web-fileserver.dirk.nl/offers%2F8833d70d-5cec-4e7e-8689-ac9b3f71c57c.png?width=190",
       "url": "https://www.dirk.nl/boodschappen/brood-beleg-koek/brood/van%20t%20huijs%20feeststol%20met%20amandelspijs/110665",
       "deal": "Actieprijs",
+      "validFrom": null,
+      "validUntil": "2026-12-26"
+    },
+    {
+      "id": "https://www.dirk.nl/boodschappen/brood-beleg-koek/brood/van%20t%20huijs%20appel-kaneel%20stol/127936",
+      "name": "VAN 'T HUIJS Appel-kaneel stol",
+      "brand": "",
+      "size": "700 g",
+      "store": "Dirk",
+      "cat": "Overig",
+      "price": 3.49,
+      "old": null,
+      "image": "https://web-fileserver.dirk.nl/offers%2Fac70f41c-4465-49b7-97f5-faec9e9d8c02.png?width=190",
+      "url": "https://www.dirk.nl/boodschappen/brood-beleg-koek/brood/van%20t%20huijs%20appel-kaneel%20stol/127936",
+      "deal": "Aanbieding, normale prijs niet vermeld",
+      "validFrom": null,
+      "validUntil": "2026-12-26"
+    },
+    {
+      "id": "https://www.dirk.nl/boodschappen/brood-beleg-koek/brood/van%20t%20huijs%20scones%20met%20rozijnen/128315",
+      "name": "VAN 'T HUIJS Scones met rozijnen",
+      "brand": "",
+      "size": "4 Stuks",
+      "store": "Dirk",
+      "cat": "Overig",
+      "price": 2.49,
+      "old": null,
+      "image": "https://web-fileserver.dirk.nl/offers%2F2026a4e4-eece-4750-82f8-b6186ea2a23b.png?width=190",
+      "url": "https://www.dirk.nl/boodschappen/brood-beleg-koek/brood/van%20t%20huijs%20scones%20met%20rozijnen/128315",
+      "deal": "Aanbieding, normale prijs niet vermeld",
+      "validFrom": null,
+      "validUntil": "2026-12-26"
+    },
+    {
+      "id": "https://www.dirk.nl/boodschappen/brood-beleg-koek/brood/van%20t%20huijs%20burgerbroodjes%20brioche%20mini/102508",
+      "name": "Van 't Huijs Burgerbroodjes brioche mini",
+      "brand": "",
+      "size": "8 stuks",
+      "store": "Dirk",
+      "cat": "Overig",
+      "price": 0.99,
+      "old": null,
+      "image": "https://web-fileserver.dirk.nl/offers%2F022121c9-991a-4524-bb9a-0ab0cbb0856e.png?width=190",
+      "url": "https://www.dirk.nl/boodschappen/brood-beleg-koek/brood/van%20t%20huijs%20burgerbroodjes%20brioche%20mini/102508",
+      "deal": "Aanbieding, normale prijs niet vermeld",
       "validFrom": null,
       "validUntil": "2026-12-26"
     },
@@ -737,6 +887,21 @@
       "validUntil": "2026-12-26"
     },
     {
+      "id": "https://www.dirk.nl/boodschappen/brood-beleg-koek/brood/van%20t%20huijs%20tulbandcake%20red%20velvet/128125",
+      "name": "VAN 'T HUIJS Tulbandcake red velvet",
+      "brand": "",
+      "size": "350 g",
+      "store": "Dirk",
+      "cat": "Overig",
+      "price": 3.49,
+      "old": null,
+      "image": "https://web-fileserver.dirk.nl/offers%2F1d7515d5-f09c-4936-bcaf-99a919ddaa4d.png?width=190",
+      "url": "https://www.dirk.nl/boodschappen/brood-beleg-koek/brood/van%20t%20huijs%20tulbandcake%20red%20velvet/128125",
+      "deal": "Aanbieding, normale prijs niet vermeld",
+      "validFrom": null,
+      "validUntil": "2026-12-26"
+    },
+    {
       "id": "https://www.dirk.nl/boodschappen/brood-beleg-koek/broodjes-snacks/vers%20feestdonut/127562",
       "name": "Vers Feestdonut",
       "brand": "",
@@ -752,6 +917,36 @@
       "validUntil": "2026-12-26"
     },
     {
+      "id": "https://www.dirk.nl/boodschappen/brood-beleg-koek/vers-klein-gebak/winter%20kasteeltjes/118805",
+      "name": "Winter kasteeltjes",
+      "brand": "",
+      "size": "4 stuks",
+      "store": "Dirk",
+      "cat": "Overig",
+      "price": 2.99,
+      "old": null,
+      "image": "https://web-fileserver.dirk.nl/offers%2F4a9e52d6-abee-44c6-bd98-2f2c2afee516.png?width=190",
+      "url": "https://www.dirk.nl/boodschappen/brood-beleg-koek/vers-klein-gebak/winter%20kasteeltjes/118805",
+      "deal": "Aanbieding, normale prijs niet vermeld",
+      "validFrom": null,
+      "validUntil": "2026-12-26"
+    },
+    {
+      "id": "https://www.dirk.nl/boodschappen/brood-beleg-koek/broodbeleg/clotted%20cream/26973",
+      "name": "Clotted cream",
+      "brand": "",
+      "size": "170 g",
+      "store": "Dirk",
+      "cat": "Overig",
+      "price": 3.49,
+      "old": null,
+      "image": "https://web-fileserver.dirk.nl/offers%2F9acd6be8-3f6d-4234-8483-8775b7960704.png?width=190",
+      "url": "https://www.dirk.nl/boodschappen/brood-beleg-koek/broodbeleg/clotted%20cream/26973",
+      "deal": "Aanbieding, normale prijs niet vermeld",
+      "validFrom": null,
+      "validUntil": "2026-12-26"
+    },
+    {
       "id": "https://www.dirk.nl/boodschappen/zuivel-kaas/overige-kazen/van%20t%20huijs%20luxe%20kaasplateau/128792",
       "name": "VAN 'T HUIJS Luxe kaasplateau",
       "brand": "",
@@ -762,6 +957,21 @@
       "old": null,
       "image": "https://web-fileserver.dirk.nl/offers%2F86b372ae-5e84-4413-b1bc-e1f88c88e81a.png?width=190",
       "url": "https://www.dirk.nl/boodschappen/zuivel-kaas/overige-kazen/van%20t%20huijs%20luxe%20kaasplateau/128792",
+      "deal": "Aanbieding, normale prijs niet vermeld",
+      "validFrom": null,
+      "validUntil": "2026-12-26"
+    },
+    {
+      "id": "https://www.dirk.nl/boodschappen/zuivel-kaas/toetjes/van%20t%20huijs%20tiramisu/100439",
+      "name": "Van 't Huijs Tiramisu",
+      "brand": "",
+      "size": "300 g",
+      "store": "Dirk",
+      "cat": "Overig",
+      "price": 2.99,
+      "old": null,
+      "image": "https://web-fileserver.dirk.nl/offers%2F3c9ed20d-d61b-4145-a2f8-7ed9f4c64999.png?width=190",
+      "url": "https://www.dirk.nl/boodschappen/zuivel-kaas/toetjes/van%20t%20huijs%20tiramisu/100439",
       "deal": "Aanbieding, normale prijs niet vermeld",
       "validFrom": null,
       "validUntil": "2026-12-26"
@@ -1097,6 +1307,36 @@
       "validUntil": "2026-12-26"
     },
     {
+      "id": "https://www.dirk.nl/boodschappen/snacks-snoep/zoutjes/euro%20patisserie%20roomboter%20mini%20kaasstengels%20met%20zaden/90653",
+      "name": "Euro Patisserie Roomboter mini kaasstengels met zaden",
+      "brand": "",
+      "size": "100 g",
+      "store": "Dirk",
+      "cat": "Overig",
+      "price": 1.49,
+      "old": null,
+      "image": "https://web-fileserver.dirk.nl/offers%2Fb652b310-8177-4ccd-bcf0-0d207eaec8de.png?width=190",
+      "url": "https://www.dirk.nl/boodschappen/snacks-snoep/zoutjes/euro%20patisserie%20roomboter%20mini%20kaasstengels%20met%20zaden/90653",
+      "deal": "Aanbieding, normale prijs niet vermeld",
+      "validFrom": null,
+      "validUntil": "2026-12-26"
+    },
+    {
+      "id": "https://www.dirk.nl/boodschappen/snacks-snoep/chocolade/lonka%20soft%20nougat%20pinda%20vruchten/129790",
+      "name": "Lonka Soft nougat pinda vruchten",
+      "brand": "",
+      "size": "170 g",
+      "store": "Dirk",
+      "cat": "Overig",
+      "price": 0.99,
+      "old": null,
+      "image": "https://web-fileserver.dirk.nl/offers%2F00ac3f27-344b-4607-ad4c-03d76aafb284.png?width=190",
+      "url": "https://www.dirk.nl/boodschappen/snacks-snoep/chocolade/lonka%20soft%20nougat%20pinda%20vruchten/129790",
+      "deal": "Aanbieding, normale prijs niet vermeld",
+      "validFrom": null,
+      "validUntil": "2026-12-26"
+    },
+    {
       "id": "https://www.dirk.nl/boodschappen/snacks-snoep/seizoens-zoetwaren/zoet%20moment%20luxe%20bonbons/98236",
       "name": "Zoet Moment luxe bonbons",
       "brand": "",
@@ -1162,29 +1402,29 @@
   },
   "audit": {
     "candidateCount": 162,
-    "recognizedCount": 77,
-    "unrecognizedCount": 85,
+    "recognizedCount": 93,
+    "unrecognizedCount": 69,
     "unlinkedCount": 69,
     "byCategory": {
       "Aardappelen, groente & fruit": {
         "found": 29,
-        "recognized": 24,
-        "unrecognized": 5
+        "recognized": 26,
+        "unrecognized": 3
       },
       "Vlees & vis": {
         "found": 31,
-        "recognized": 21,
-        "unrecognized": 10
+        "recognized": 24,
+        "unrecognized": 7
       },
       "Brood, beleg & koek": {
         "found": 21,
-        "recognized": 5,
-        "unrecognized": 16
+        "recognized": 13,
+        "unrecognized": 8
       },
       "Zuivel & kaas": {
         "found": 11,
-        "recognized": 4,
-        "unrecognized": 7
+        "recognized": 5,
+        "unrecognized": 6
       },
       "Dranken, sap, koffie & thee": {
         "found": 38,
@@ -1198,8 +1438,8 @@
       },
       "Huishoud & huisdieren": {
         "found": 18,
-        "recognized": 5,
-        "unrecognized": 13
+        "recognized": 7,
+        "unrecognized": 11
       },
       "Maaltijden, salades & tapas": {
         "found": 4,
@@ -1213,182 +1453,6 @@
       }
     },
     "unrecognized": [
-      {
-        "key": "https://www.dirk.nl/boodschappen/aardappelen-groente-fruit/groente/gourmetgroenten/99889",
-        "name": "Gourmetgroenten 260 g",
-        "category": "Aardappelen, groente & fruit",
-        "hasProductLink": true,
-        "url": "https://www.dirk.nl/boodschappen/aardappelen-groente-fruit/groente/gourmetgroenten/99889",
-        "image": "https://web-fileserver.dirk.nl/artikelen%2F458807_2026-12-20_03-05-57-573_97b09a08-0f45-4472-b88f-9cfc23dc3cae.png?width=190",
-        "recognized": false,
-        "reason": "Prijs of actievoorwaarden niet betrouwbaar herkend",
-        "sample": "2 49 Gourmetgroenten 260 g"
-      },
-      {
-        "key": "https://www.dirk.nl/boodschappen/aardappelen-groente-fruit/fruit/kistje%20mandarijnen/4553",
-        "name": "Kistje mandarijnen 2,3 kg",
-        "category": "Aardappelen, groente & fruit",
-        "hasProductLink": true,
-        "url": "https://www.dirk.nl/boodschappen/aardappelen-groente-fruit/fruit/kistje%20mandarijnen/4553",
-        "image": "https://web-fileserver.dirk.nl/artikelen%2F213535_1_268720_638995719500182302.png?width=190",
-        "recognized": false,
-        "reason": "Prijs of actievoorwaarden niet betrouwbaar herkend",
-        "sample": "PER KIST 4 99 Kistje mandarijnen 2,3 kg"
-      },
-      {
-        "key": "https://www.dirk.nl/boodschappen/vlees-vis/overig-vlees-gevogelte/buytenlust%20hertenbiefstuk%202%20stuks/44218",
-        "name": "Buytenlust Hertenbiefstuk 2 stuks 200 g",
-        "category": "Vlees & vis",
-        "hasProductLink": true,
-        "url": "https://www.dirk.nl/boodschappen/vlees-vis/overig-vlees-gevogelte/buytenlust%20hertenbiefstuk%202%20stuks/44218",
-        "image": "https://web-fileserver.dirk.nl/offers%2F7fe2bb08-db45-4671-bc53-628a80a7ed84.png?width=190",
-        "recognized": false,
-        "reason": "Prijs of actievoorwaarden niet betrouwbaar herkend",
-        "sample": "200 GRAM 5 99 Buytenlust Hertenbiefstuk 2 stuks 200 g"
-      },
-      {
-        "key": "https://www.dirk.nl/boodschappen/vlees-vis/vleeswaren/woorts%20ossenworst%20met%20truffelsmaak/113946",
-        "name": "Woorts Ossenworst met truffelsmaak 150 g",
-        "category": "Vlees & vis",
-        "hasProductLink": true,
-        "url": "https://www.dirk.nl/boodschappen/vlees-vis/vleeswaren/woorts%20ossenworst%20met%20truffelsmaak/113946",
-        "image": "https://web-fileserver.dirk.nl/offers%2F3704a67d-16d8-4a10-b0c4-f1bed21b089d.png?width=190",
-        "recognized": false,
-        "reason": "Prijs of actievoorwaarden niet betrouwbaar herkend",
-        "sample": "2 49 Woorts Ossenworst met truffelsmaak 150 g"
-      },
-      {
-        "key": "https://www.dirk.nl/boodschappen/vlees-vis/bbq-gourmet-fondue/van%20t%20huijs%20varkensfilet%20braadstuk/120354",
-        "name": "Van 't Huijs Varkensfilet braadstuk 600 g",
-        "category": "Vlees & vis",
-        "hasProductLink": true,
-        "url": "https://www.dirk.nl/boodschappen/vlees-vis/bbq-gourmet-fondue/van%20t%20huijs%20varkensfilet%20braadstuk/120354",
-        "image": "https://web-fileserver.dirk.nl/offers%2Fd4309ca4-d939-4f1d-bc38-feef2a2f1077.png?width=190",
-        "recognized": false,
-        "reason": "Prijs of actievoorwaarden niet betrouwbaar herkend",
-        "sample": "KERSTSTUNT 5 99 Van 't Huijs Varkensfilet braadstuk 600 g"
-      },
-      {
-        "key": "https://www.dirk.nl/boodschappen/brood-beleg-koek/brood/van%20t%20huijs%20partybroodjes%2015%20stuks/98247",
-        "name": "Van 't Huijs Partybroodjes 15 stuks Per pak",
-        "category": "Brood, beleg & koek",
-        "hasProductLink": true,
-        "url": "https://www.dirk.nl/boodschappen/brood-beleg-koek/brood/van%20t%20huijs%20partybroodjes%2015%20stuks/98247",
-        "image": "https://web-fileserver.dirk.nl/offers%2Ff94efdd2-9682-43ad-8d1e-2833d32ebb11.png?width=190",
-        "recognized": false,
-        "reason": "Prijs of actievoorwaarden niet betrouwbaar herkend",
-        "sample": "15 STUKS 2 49 Van 't Huijs Partybroodjes 15 stuks Per pak"
-      },
-      {
-        "key": "https://www.dirk.nl/boodschappen/brood-beleg-koek/brood/vers%20mini%20mix%20bagel/118615",
-        "name": "Vers Mini mix bagel 6 Stuks",
-        "category": "Brood, beleg & koek",
-        "hasProductLink": true,
-        "url": "https://www.dirk.nl/boodschappen/brood-beleg-koek/brood/vers%20mini%20mix%20bagel/118615",
-        "image": "https://web-fileserver.dirk.nl/offers%2F365b2159-0755-4bfb-9d37-640a55e88450.png?width=190",
-        "recognized": false,
-        "reason": "Prijs of actievoorwaarden niet betrouwbaar herkend",
-        "sample": "6-PACK 1 99 Vers Mini mix bagel 6 Stuks"
-      },
-      {
-        "key": "https://www.dirk.nl/boodschappen/brood-beleg-koek/brood/van%20t%20huijs%20appel-kaneel%20stol/127936",
-        "name": "VAN 'T HUIJS Appel-kaneel stol 700 g",
-        "category": "Brood, beleg & koek",
-        "hasProductLink": true,
-        "url": "https://www.dirk.nl/boodschappen/brood-beleg-koek/brood/van%20t%20huijs%20appel-kaneel%20stol/127936",
-        "image": "https://web-fileserver.dirk.nl/offers%2Fac70f41c-4465-49b7-97f5-faec9e9d8c02.png?width=190",
-        "recognized": false,
-        "reason": "Prijs of actievoorwaarden niet betrouwbaar herkend",
-        "sample": "3 49 VAN 'T HUIJS Appel-kaneel stol 700 g"
-      },
-      {
-        "key": "https://www.dirk.nl/boodschappen/brood-beleg-koek/brood/van%20t%20huijs%20scones%20met%20rozijnen/128315",
-        "name": "VAN 'T HUIJS Scones met rozijnen 4 Stuks",
-        "category": "Brood, beleg & koek",
-        "hasProductLink": true,
-        "url": "https://www.dirk.nl/boodschappen/brood-beleg-koek/brood/van%20t%20huijs%20scones%20met%20rozijnen/128315",
-        "image": "https://web-fileserver.dirk.nl/offers%2F2026a4e4-eece-4750-82f8-b6186ea2a23b.png?width=190",
-        "recognized": false,
-        "reason": "Prijs of actievoorwaarden niet betrouwbaar herkend",
-        "sample": "2 49 VAN 'T HUIJS Scones met rozijnen 4 Stuks"
-      },
-      {
-        "key": "https://www.dirk.nl/boodschappen/brood-beleg-koek/brood/van%20t%20huijs%20burgerbroodjes%20brioche%20mini/102508",
-        "name": "Van 't Huijs Burgerbroodjes brioche mini 8 stuks",
-        "category": "Brood, beleg & koek",
-        "hasProductLink": true,
-        "url": "https://www.dirk.nl/boodschappen/brood-beleg-koek/brood/van%20t%20huijs%20burgerbroodjes%20brioche%20mini/102508",
-        "image": "https://web-fileserver.dirk.nl/offers%2F022121c9-991a-4524-bb9a-0ab0cbb0856e.png?width=190",
-        "recognized": false,
-        "reason": "Prijs of actievoorwaarden niet betrouwbaar herkend",
-        "sample": "99 Van 't Huijs Burgerbroodjes brioche mini 8 stuks"
-      },
-      {
-        "key": "https://www.dirk.nl/boodschappen/brood-beleg-koek/brood/van%20t%20huijs%20tulbandcake%20red%20velvet/128125",
-        "name": "VAN 'T HUIJS Tulbandcake red velvet 350 g",
-        "category": "Brood, beleg & koek",
-        "hasProductLink": true,
-        "url": "https://www.dirk.nl/boodschappen/brood-beleg-koek/brood/van%20t%20huijs%20tulbandcake%20red%20velvet/128125",
-        "image": "https://web-fileserver.dirk.nl/offers%2F1d7515d5-f09c-4936-bcaf-99a919ddaa4d.png?width=190",
-        "recognized": false,
-        "reason": "Prijs of actievoorwaarden niet betrouwbaar herkend",
-        "sample": "3 49 VAN 'T HUIJS Tulbandcake red velvet 350 g"
-      },
-      {
-        "key": "https://www.dirk.nl/boodschappen/brood-beleg-koek/vers-klein-gebak/winter%20kasteeltjes/118805",
-        "name": "Winter kasteeltjes 4 stuks",
-        "category": "Brood, beleg & koek",
-        "hasProductLink": true,
-        "url": "https://www.dirk.nl/boodschappen/brood-beleg-koek/vers-klein-gebak/winter%20kasteeltjes/118805",
-        "image": "https://web-fileserver.dirk.nl/offers%2F4a9e52d6-abee-44c6-bd98-2f2c2afee516.png?width=190",
-        "recognized": false,
-        "reason": "Prijs of actievoorwaarden niet betrouwbaar herkend",
-        "sample": "4-PACK 2 99 Winter kasteeltjes 4 stuks"
-      },
-      {
-        "key": "https://www.dirk.nl/boodschappen/brood-beleg-koek/broodbeleg/clotted%20cream/26973",
-        "name": "Clotted cream 170 g",
-        "category": "Brood, beleg & koek",
-        "hasProductLink": true,
-        "url": "https://www.dirk.nl/boodschappen/brood-beleg-koek/broodbeleg/clotted%20cream/26973",
-        "image": "https://web-fileserver.dirk.nl/offers%2F9acd6be8-3f6d-4234-8483-8775b7960704.png?width=190",
-        "recognized": false,
-        "reason": "Prijs of actievoorwaarden niet betrouwbaar herkend",
-        "sample": "3 49 Clotted cream 170 g"
-      },
-      {
-        "key": "https://www.dirk.nl/boodschappen/zuivel-kaas/toetjes/van%20t%20huijs%20tiramisu/100439",
-        "name": "Van 't Huijs Tiramisu 300 g",
-        "category": "Zuivel & kaas",
-        "hasProductLink": true,
-        "url": "https://www.dirk.nl/boodschappen/zuivel-kaas/toetjes/van%20t%20huijs%20tiramisu/100439",
-        "image": "https://web-fileserver.dirk.nl/offers%2F3c9ed20d-d61b-4145-a2f8-7ed9f4c64999.png?width=190",
-        "recognized": false,
-        "reason": "Prijs of actievoorwaarden niet betrouwbaar herkend",
-        "sample": "2 99 Van 't Huijs Tiramisu 300 g"
-      },
-      {
-        "key": "https://www.dirk.nl/boodschappen/snacks-snoep/zoutjes/euro%20patisserie%20roomboter%20mini%20kaasstengels%20met%20zaden/90653",
-        "name": "Euro Patisserie Roomboter mini kaasstengels met zaden 100 g",
-        "category": "Huishoud & huisdieren",
-        "hasProductLink": true,
-        "url": "https://www.dirk.nl/boodschappen/snacks-snoep/zoutjes/euro%20patisserie%20roomboter%20mini%20kaasstengels%20met%20zaden/90653",
-        "image": "https://web-fileserver.dirk.nl/offers%2Ffe127abd-b705-46b5-8c46-bd12220e825e.png?width=190",
-        "recognized": false,
-        "reason": "Prijs of actievoorwaarden niet betrouwbaar herkend",
-        "sample": "Snacks & snoep van 3.19 1 99 1 de Beste Cashewnoten Kuip 170 gram. 1 49 Euro Patisserie Roomboter mini kaasstengels met zaden 100 g van 2.09 - 2.95 1 99 Duyvis Zak 275 gram. KERSTSTUNT 99 Lonka Soft nougat pinda vruchten 170 g van 1.99 - 2.19 1 49 LU"
-      },
-      {
-        "key": "https://www.dirk.nl/boodschappen/snacks-snoep/chocolade/lonka%20soft%20nougat%20pinda%20vruchten/129790",
-        "name": "Lonka Soft nougat pinda vruchten 170 g",
-        "category": "Huishoud & huisdieren",
-        "hasProductLink": true,
-        "url": "https://www.dirk.nl/boodschappen/snacks-snoep/chocolade/lonka%20soft%20nougat%20pinda%20vruchten/129790",
-        "image": "https://web-fileserver.dirk.nl/offers%2Ffe127abd-b705-46b5-8c46-bd12220e825e.png?width=190",
-        "recognized": false,
-        "reason": "Prijs of actievoorwaarden niet betrouwbaar herkend",
-        "sample": "Snacks & snoep van 3.19 1 99 1 de Beste Cashewnoten Kuip 170 gram. 1 49 Euro Patisserie Roomboter mini kaasstengels met zaden 100 g van 2.09 - 2.95 1 99 Duyvis Zak 275 gram. KERSTSTUNT 99 Lonka Soft nougat pinda vruchten 170 g van 1.99 - 2.19 1 49 LU"
-      },
       {
         "key": "unlinked:https://web-fileserver.dirk.nl/offers%2Ffcff102c-e4b5-473a-b9c3-66b6e5ca9606.png",
         "name": "Fruitsalade, meloen medley of granaatappelpitjes",
@@ -2151,9 +2215,9 @@
     ]
   },
   "status": {
-    "Dirk": "77 aanbiedingen herkend; einddatum 2026-12-26",
+    "Dirk": "93 aanbiedingen herkend; einddatum 2026-12-26",
     "details": {
-      "https://www.dirk.nl/aanbiedingen": "77 aanbiedingen herkend; einddatum 2026-12-26",
+      "https://www.dirk.nl/aanbiedingen": "93 aanbiedingen herkend; einddatum 2026-12-26",
       "https://www.dirk.nl/aanbiedingen/vanaf-woensdag": "Pagina gecontroleerd; toekomstige acties niet toegevoegd (0)",
       "https://www.dirk.nl/aanbiedingen/vanaf-zondag": "Ophalen mislukt: HTTPError"
     }

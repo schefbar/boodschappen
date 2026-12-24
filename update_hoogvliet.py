@@ -104,13 +104,38 @@ def card_candidates(soup,until):
             audit.append({'name':name,'url':link,'image':src,'sample':text[:220],'reason':'Geen ondubbelzinnige oude en actieprijs in dezelfde kaart'})
     return offers,audit
 
+def html_diagnostics(response, soup):
+    """Metadata only: no cookies, headers, raw HTML, or embedded scripts."""
+    from collections import Counter
+    links=[a.get('href','') for a in soup.select('a[href]')]
+    scripts=soup.select('script')
+    text=clean(soup.get_text(' ',strip=True))
+    return {
+        'httpStatus':response.status_code,
+        'finalUrl':response.url,
+        'htmlBytes':len(response.content),
+        'pageTitle':clean(soup.title.get_text(' ',strip=True))[:120] if soup.title else None,
+        'textLength':len(text),
+        'textPreview':text[:350],
+        'tagCounts':dict(Counter(tag.name for tag in soup.find_all(True)).most_common(12)),
+        'linksTotal':len(links),
+        'productLinks':sum('/product/' in x for x in links),
+        'images':len(soup.select('img')),
+        'scripts':len(scripts),
+        'jsonLdScripts':len(soup.select('script[type="application/ld+json"]')),
+        'nextDataScripts':len(soup.select('script#__NEXT_DATA__')),
+        'priceWordOccurrences':len(__import__('re').findall(r'\b(?:prijs|gratis|voor)\b',text,__import__('re').I)),
+        'possibleDynamicPage':len(text)<400 and len(scripts)>5,
+    }
+
 def run():
     now=dt.datetime.now(dt.timezone.utc)
     report={'checkedAt':now.isoformat(),'source':URL,'status':'','candidates':0,'recognized':0,'unrecognized':[]}
     try:
         r=requests.get(URL,timeout=30,headers={'User-Agent':'Mozilla/5.0'})
-        r.raise_for_status()
         soup=BeautifulSoup(r.text,'html.parser')
+        report['htmlDiagnostics']=html_diagnostics(r,soup)
+        r.raise_for_status()
         heading=clean(soup.get_text(' ',strip=True)[:600])
         until=end_date(heading,now.date())
         offers=structured_offers(soup,until)
@@ -133,4 +158,5 @@ def run():
         report['status']='fetch failed: '+type(e).__name__
     AUDIT.write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
     print('Hoogvliet:',report['status'],'recognized:',report['recognized'],'candidates:',report['candidates'])
+    print('HTML diagnostics:',json.dumps(report.get('htmlDiagnostics',{}),ensure_ascii=False))
 if __name__=='__main__':run()

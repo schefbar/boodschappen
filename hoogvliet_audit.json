@@ -1,9 +1,39 @@
 {
-  "checkedAt": "2026-12-24T10:29:26.148333+00:00",
+  "checkedAt": "2026-12-24T10:49:49.924556+00:00",
   "source": "https://hoogvliet.nl/aanbiedingen",
   "status": "blocked: insufficient validated offers",
   "candidates": 0,
   "recognized": 0,
   "unrecognized": [],
+  "htmlDiagnostics": {
+    "httpStatus": 200,
+    "finalUrl": "https://hoogvliet.nl/aanbiedingen",
+    "htmlBytes": 3038,
+    "pageTitle": "Client Challenge",
+    "textLength": 303,
+    "textPreview": "Client Challenge JavaScript is disabled in your browser. Please enable JavaScript to proceed. A required part of this site couldn’t load. This may be due to a browser extension, network issues, or browser settings. Please check your connection, disable any ad blockers, or try using a different browser.",
+    "tagCounts": {
+      "div": 3,
+      "meta": 2,
+      "link": 2,
+      "html": 1,
+      "head": 1,
+      "title": 1,
+      "style": 1,
+      "body": 1,
+      "noscript": 1,
+      "img": 1,
+      "span": 1,
+      "p": 1
+    },
+    "linksTotal": 0,
+    "productLinks": 0,
+    "images": 1,
+    "scripts": 1,
+    "jsonLdScripts": 0,
+    "nextDataScripts": 0,
+    "priceWordOccurrences": 0,
+    "possibleDynamicPage": false
+  },
   "validUntil": null
 }

@@ -1,1 +1,9 @@
-{"status":"Nog niet uitgevoerd","candidates":0,"recognized":0,"unrecognized":[]}
+{
+  "checkedAt": "2026-12-24T10:29:26.148333+00:00",
+  "source": "https://hoogvliet.nl/aanbiedingen",
+  "status": "blocked: insufficient validated offers",
+  "candidates": 0,
+  "recognized": 0,
+  "unrecognized": [],
+  "validUntil": null
+}

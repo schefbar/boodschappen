@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T08:56:37.970007+00:00",
+  "updatedAt": "2026-12-26T08:35:54.143926+00:00",
   "offers": [
     {
       "id": "https://www.dirk.nl/boodschappen/aardappelen-groente-fruit/groente/1%20de%20beste%20gesneden%20champignons/103735",
@@ -160,7 +160,7 @@
       "cat": "Overig",
       "price": 1.99,
       "old": 2.29,
-      "image": "https://web-fileserver.dirk.nl/artikelen%2F248060_2026-12-25_03-02-30-762_7e70603b-ecc2-4aad-a41a-8868ff9b7b3d.png?width=190",
+      "image": "https://web-fileserver.dirk.nl/artikelen%2F248060_2026-12-26_03-01-40-111_5448f7c1-b01b-4ff3-b8fe-b3f190812519.png?width=190",
       "url": "https://www.dirk.nl/boodschappen/aardappelen-groente-fruit/fruit/eat%20me%20avocado%20ready%20to%20eat/57949",
       "deal": "Actieprijs",
       "validFrom": null,
@@ -235,7 +235,7 @@
       "cat": "Overig",
       "price": 0.99,
       "old": 1.19,
-      "image": "https://web-fileserver.dirk.nl/artikelen%2F478209_2026-12-25_03-08-46-065_345fe787-2e08-45c3-8bcf-8682ee12dc95.png?width=190",
+      "image": "https://web-fileserver.dirk.nl/artikelen%2F478209_2026-12-26_03-07-19-739_ee3f0e80-75e1-4444-8d1a-37bcea5a6d4d.png?width=190",
       "url": "https://www.dirk.nl/boodschappen/aardappelen-groente-fruit/groente/1%20de%20beste%20rode%20uien/116188",
       "deal": "Actieprijs",
       "validFrom": null,
@@ -250,7 +250,7 @@
       "cat": "Overig",
       "price": 5.99,
       "old": null,
-      "image": "https://web-fileserver.dirk.nl/artikelen%2F434152_2026-12-25_03-03-16-484_f6de41b5-a884-4e75-a485-085fbd8e801e.png?width=190",
+      "image": "https://web-fileserver.dirk.nl/artikelen%2F434152_2026-12-26_03-02-40-216_b8d81b91-0f1a-48ac-a01a-e2b795816ec7.png?width=190",
       "url": "https://www.dirk.nl/boodschappen/aardappelen-groente-fruit/fruit/kersen%20chili/75936",
       "deal": "Aanbieding, normale prijs niet vermeld",
       "validFrom": null,
@@ -325,7 +325,7 @@
       "cat": "Overig",
       "price": 3.79,
       "old": 3.99,
-      "image": "https://web-fileserver.dirk.nl/artikelen%2F420009_2026-12-25_03-08-40-812_c9a15068-d27c-4471-9c9d-10c0016bb6c8.png?width=190",
+      "image": "https://web-fileserver.dirk.nl/artikelen%2F420009_2026-12-26_03-07-27-164_46971e6e-5805-4c8a-ab09-9cb1bf3c5420.png?width=190",
       "url": "https://www.dirk.nl/boodschappen/aardappelen-groente-fruit/gedroogd-fruit-noten/pijnboompitten/66225",
       "deal": "Actieprijs",
       "validFrom": null,
@@ -340,7 +340,7 @@
       "cat": "Overig",
       "price": 2.49,
       "old": 2.89,
-      "image": "https://web-fileserver.dirk.nl/artikelen%2F394551_2026-12-25_03-02-46-877_8c01ba1f-0a5f-429f-9616-662549362e87.png?width=190",
+      "image": "https://web-fileserver.dirk.nl/artikelen%2F394551_2026-12-26_03-02-09-268_567e4a76-2d8c-4174-a087-bb85b34fbfc0.png?width=190",
       "url": "https://www.dirk.nl/boodschappen/aardappelen-groente-fruit/groente/puntpaprika%20rood/41475",
       "deal": "Actieprijs",
       "validFrom": null,
@@ -370,7 +370,7 @@
       "cat": "Overig",
       "price": 0.99,
       "old": 1.19,
-      "image": "https://web-fileserver.dirk.nl/artikelen%2F268607_2026-12-25_03-07-25-060_ce90adff-91b1-463a-a582-aed89518c5b3.png?width=190",
+      "image": "https://web-fileserver.dirk.nl/artikelen%2F268607_2026-12-26_03-05-46-912_312fa867-c9b5-42f3-b304-5304c4b59f91.png?width=190",
       "url": "https://www.dirk.nl/boodschappen/aardappelen-groente-fruit/sla-verse-kruiden/1%20de%20beste%20mini%20romaine/4502",
       "deal": "Actieprijs",
       "validFrom": null,
@@ -2505,7 +2505,7 @@
     "Dirk": "93 productaanbiedingen + 69 aanbiedingen zonder productlink; einddatum 2026-12-26",
     "details": {
       "https://www.dirk.nl/aanbiedingen": "93 productaanbiedingen + 69 aanbiedingen zonder productlink; einddatum 2026-12-26",
-      "https://www.dirk.nl/aanbiedingen/vanaf-woensdag": "Pagina gecontroleerd; toekomstige acties niet toegevoegd (0)",
+      "https://www.dirk.nl/aanbiedingen/vanaf-woensdag": "Pagina gecontroleerd; toekomstige acties niet toegevoegd (62)",
       "https://www.dirk.nl/aanbiedingen/vanaf-zondag": "Ophalen mislukt: HTTPError"
     }
   },

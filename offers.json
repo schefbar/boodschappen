@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T08:44:12.963840+00:00",
+  "updatedAt": "2026-12-28T09:43:21.940271+00:00",
   "offers": [
     {
       "id": "https://www.dirk.nl/boodschappen/aardappelen-groente-fruit/fruit/hollandse%20goudreinet/4518",
@@ -145,7 +145,7 @@
       "cat": "Overig",
       "price": 3.49,
       "old": 3.69,
-      "image": "https://web-fileserver.dirk.nl/artikelen%2F439198_2026-12-27_03-06-57-463_b0d25f69-fb9a-4bf7-b3c3-d9bc48e28790.png?width=190",
+      "image": "https://web-fileserver.dirk.nl/artikelen%2F439198_2026-12-28_03-07-11-306_4a628301-9a83-45c0-a4fc-baeb4764c606.png?width=190",
       "url": "https://www.dirk.nl/boodschappen/aardappelen-groente-fruit/fruit/zespri%20kiwi%20sungold%20verpakt/79546",
       "deal": "Actieprijs",
       "validFrom": null,
@@ -175,7 +175,7 @@
       "cat": "Overig",
       "price": 2.49,
       "old": 2.75,
-      "image": "https://web-fileserver.dirk.nl/artikelen%2F268631_2026-12-27_03-02-29-910_03adcbc1-c31b-4a62-812c-ac3e463fbfe1.png?width=190",
+      "image": "https://web-fileserver.dirk.nl/artikelen%2F268631_2026-12-28_03-02-36-563_603d0e67-1c3f-4e01-9ef3-cbaf10c160ca.png?width=190",
       "url": "https://www.dirk.nl/boodschappen/aardappelen-groente-fruit/groente/1%20de%20beste%20snoeptomaatjes%20500%20gram/4511",
       "deal": "Actieprijs",
       "validFrom": null,
@@ -190,7 +190,7 @@
       "cat": "Overig",
       "price": 2.49,
       "old": 2.89,
-      "image": "https://web-fileserver.dirk.nl/artikelen%2F394551_2026-12-27_03-02-39-470_7125aa3b-eee7-4ca2-b8ac-9820201a602a.png?width=190",
+      "image": "https://web-fileserver.dirk.nl/artikelen%2F394551_2026-12-28_03-02-40-162_f67d523d-149e-4e9f-8c03-40ee65664727.png?width=190",
       "url": "https://www.dirk.nl/boodschappen/aardappelen-groente-fruit/groente/puntpaprika%20rood/41475",
       "deal": "Actieprijs",
       "validFrom": null,
@@ -205,7 +205,7 @@
       "cat": "Overig",
       "price": 3.99,
       "old": null,
-      "image": "https://web-fileserver.dirk.nl/artikelen%2F247739_2026-12-27_03-07-46-771_2541c365-45cf-4469-a83d-623c20021814.png?width=190",
+      "image": "https://web-fileserver.dirk.nl/artikelen%2F247739_2026-12-28_03-07-32-524_1cd17ea9-faa2-4930-b2ac-d78ade9b9607.png?width=190",
       "url": "https://www.dirk.nl/boodschappen/aardappelen-groente-fruit/fruit/1%20de%20beste%20blauwe%20bessen/51069",
       "deal": "Aanbieding, normale prijs niet vermeld",
       "validFrom": null,
@@ -220,7 +220,7 @@
       "cat": "Overig",
       "price": 1.99,
       "old": 2.29,
-      "image": "https://web-fileserver.dirk.nl/artikelen%2F248060_2026-12-27_03-01-29-496_6bb1148c-e4ef-4544-83b2-10ba95732e23.png?width=190",
+      "image": "https://web-fileserver.dirk.nl/artikelen%2F248060_2026-12-28_03-02-02-929_159145d1-3771-4675-8bf7-378283455d3c.png?width=190",
       "url": "https://www.dirk.nl/boodschappen/aardappelen-groente-fruit/fruit/eat%20me%20avocado%20ready%20to%20eat/57949",
       "deal": "Actieprijs",
       "validFrom": null,
@@ -655,7 +655,7 @@
       "cat": "Overig",
       "price": 14.99,
       "old": 19.98,
-      "image": "https://web-fileserver.dirk.nl/artikelen%2F935340_2026-12-26_03-01-56-112_8f7f27a6-afe2-424a-a831-ac86b158e0be.png?width=190",
+      "image": "https://web-fileserver.dirk.nl/artikelen%2F935340_2026-12-28_03-02-12-779_e7dad1e0-dcec-4d19-b323-40f2c76d2e4a.png?width=190",
       "url": "https://www.dirk.nl/boodschappen/dranken-sap-koffie-thee/bier/jupiler%20pilsener/9610",
       "deal": "Actieprijs",
       "validFrom": null,
@@ -717,21 +717,6 @@
       "old": 5.99,
       "image": "https://web-fileserver.dirk.nl/offers%2F069cf097-9d4b-48ab-b483-c673b62ad675.png?width=190",
       "url": "https://www.dirk.nl/boodschappen/dranken-sap-koffie-thee/bier/heineken%20pilsener%206x33%20cl/84265",
-      "deal": "Actieprijs",
-      "validFrom": null,
-      "validUntil": "2027-01-01"
-    },
-    {
-      "id": "https://www.dirk.nl/boodschappen/dranken-sap-koffie-thee/aperitieven-mixen/absolut%20sprite/107725",
-      "name": "Absolut Sprite",
-      "brand": "",
-      "size": "350 ml",
-      "store": "Dirk",
-      "cat": "Overig",
-      "price": 1.99,
-      "old": 2.25,
-      "image": "https://web-fileserver.dirk.nl/offers%2F2b7a158b-9318-4830-8cb3-8d61b40c6095.png?width=190",
-      "url": "https://www.dirk.nl/boodschappen/dranken-sap-koffie-thee/aperitieven-mixen/absolut%20sprite/107725",
       "deal": "Actieprijs",
       "validFrom": null,
       "validUntil": "2027-01-01"
@@ -973,6 +958,21 @@
       "image": "https://web-fileserver.dirk.nl/offers%2F3fb69127-a39d-40b2-95ff-f985c45ad54d.png?width=190",
       "url": "https://www.dirk.nl/aanbiedingen",
       "deal": "Groepsaanbieding / meerdere varianten",
+      "validFrom": null,
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "dirk-group:https://web-fileserver.dirk.nl/offers%2Facf4b7fc-f035-49bb-9dbc-1e389ef8c947.png",
+      "name": "Mangiare scrocchi",
+      "brand": "",
+      "size": "Zak 150 gram.",
+      "store": "Dirk",
+      "cat": "Aardappelen, groente & fruit",
+      "price": 0.99,
+      "old": 1.69,
+      "image": "https://web-fileserver.dirk.nl/offers%2Facf4b7fc-f035-49bb-9dbc-1e389ef8c947.png?width=190",
+      "url": "https://www.dirk.nl/aanbiedingen",
+      "deal": "Actieprijs",
       "validFrom": null,
       "validUntil": "2027-01-01"
     },
@@ -1307,6 +1307,21 @@
       "validUntil": "2027-01-01"
     },
     {
+      "id": "dirk-group:https://web-fileserver.dirk.nl/offers%2F2b7a158b-9318-4830-8cb3-8d61b40c6095.png",
+      "name": "Premix",
+      "brand": "",
+      "size": "Blik 25 cl.",
+      "store": "Dirk",
+      "cat": "Dranken, sap, koffie & thee",
+      "price": 1.99,
+      "old": 2.25,
+      "image": "https://web-fileserver.dirk.nl/offers%2F2b7a158b-9318-4830-8cb3-8d61b40c6095.png?width=190",
+      "url": "https://www.dirk.nl/aanbiedingen",
+      "deal": "Actieprijs",
+      "validFrom": null,
+      "validUntil": "2027-01-01"
+    },
+    {
       "id": "dirk-group:https://web-fileserver.dirk.nl/offers%2F86187b77-feee-481a-aeda-5269a38f6ff0.png",
       "name": "Doornbosch",
       "brand": "",
@@ -1496,21 +1511,6 @@
       "price": 1.39,
       "old": 1.92,
       "image": "https://web-fileserver.dirk.nl/offers%2F62590128-69d8-4fa2-94e8-6d3f76a1d26d.png?width=190",
-      "url": "https://www.dirk.nl/aanbiedingen",
-      "deal": "Actieprijs",
-      "validFrom": null,
-      "validUntil": "2027-01-01"
-    },
-    {
-      "id": "dirk-group:https://web-fileserver.dirk.nl/offers%2Facf4b7fc-f035-49bb-9dbc-1e389ef8c947.png",
-      "name": "Mangiare scrocchi",
-      "brand": "",
-      "size": "Zak 150 gram.",
-      "store": "Dirk",
-      "cat": "Voorraadkast",
-      "price": 0.99,
-      "old": 1.69,
-      "image": "https://web-fileserver.dirk.nl/offers%2Facf4b7fc-f035-49bb-9dbc-1e389ef8c947.png?width=190",
       "url": "https://www.dirk.nl/aanbiedingen",
       "deal": "Actieprijs",
       "validFrom": null,
@@ -1929,11 +1929,11 @@
     "candidateCount": 128,
     "recognizedCount": 128,
     "unrecognizedCount": 0,
-    "unlinkedCount": 66,
+    "unlinkedCount": 67,
     "byCategory": {
       "Aardappelen, groente & fruit": {
-        "found": 23,
-        "recognized": 23,
+        "found": 24,
+        "recognized": 24,
         "unrecognized": 0
       },
       "Vlees & vis": {
@@ -1977,8 +1977,8 @@
         "unrecognized": 0
       },
       "Voorraadkast": {
-        "found": 5,
-        "recognized": 5,
+        "found": 4,
+        "recognized": 4,
         "unrecognized": 0
       },
       "Snacks & snoep": {
@@ -1988,14 +1988,14 @@
       }
     },
     "unrecognized": [],
-    "unlinkedRecognizedCount": 66,
+    "unlinkedRecognizedCount": 67,
     "unlinkedStillUnrecognizedCount": 0
   },
   "status": {
-    "Dirk": "62 productaanbiedingen + 66 aanbiedingen zonder productlink; einddatum 2027-01-01",
+    "Dirk": "61 productaanbiedingen + 67 aanbiedingen zonder productlink; einddatum 2027-01-01",
     "details": {
-      "https://www.dirk.nl/aanbiedingen": "62 productaanbiedingen + 66 aanbiedingen zonder productlink; einddatum 2027-01-01",
-      "https://www.dirk.nl/aanbiedingen/vanaf-woensdag": "Pagina gecontroleerd; toekomstige acties niet toegevoegd (16)",
+      "https://www.dirk.nl/aanbiedingen": "61 productaanbiedingen + 67 aanbiedingen zonder productlink; einddatum 2027-01-01",
+      "https://www.dirk.nl/aanbiedingen/vanaf-woensdag": "Pagina gecontroleerd; toekomstige acties niet toegevoegd (18)",
       "https://www.dirk.nl/aanbiedingen/vanaf-zondag": "Ophalen mislukt: HTTPError"
     }
   },

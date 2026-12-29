@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T09:43:21.940271+00:00",
+  "updatedAt": "2026-12-29T09:27:23.255503+00:00",
   "offers": [
     {
       "id": "https://www.dirk.nl/boodschappen/aardappelen-groente-fruit/fruit/hollandse%20goudreinet/4518",
@@ -145,7 +145,7 @@
       "cat": "Overig",
       "price": 3.49,
       "old": 3.69,
-      "image": "https://web-fileserver.dirk.nl/artikelen%2F439198_2026-12-28_03-07-11-306_4a628301-9a83-45c0-a4fc-baeb4764c606.png?width=190",
+      "image": "https://web-fileserver.dirk.nl/artikelen%2F439198_2026-12-29_03-06-56-099_74ed58fa-a62f-4976-93c5-e9d090c06f6f.png?width=190",
       "url": "https://www.dirk.nl/boodschappen/aardappelen-groente-fruit/fruit/zespri%20kiwi%20sungold%20verpakt/79546",
       "deal": "Actieprijs",
       "validFrom": null,
@@ -175,7 +175,7 @@
       "cat": "Overig",
       "price": 2.49,
       "old": 2.75,
-      "image": "https://web-fileserver.dirk.nl/artikelen%2F268631_2026-12-28_03-02-36-563_603d0e67-1c3f-4e01-9ef3-cbaf10c160ca.png?width=190",
+      "image": "https://web-fileserver.dirk.nl/artikelen%2F268631_2026-12-29_03-02-34-802_d5c54abd-0466-4118-be8e-fead6ea45f9b.png?width=190",
       "url": "https://www.dirk.nl/boodschappen/aardappelen-groente-fruit/groente/1%20de%20beste%20snoeptomaatjes%20500%20gram/4511",
       "deal": "Actieprijs",
       "validFrom": null,
@@ -190,7 +190,7 @@
       "cat": "Overig",
       "price": 2.49,
       "old": 2.89,
-      "image": "https://web-fileserver.dirk.nl/artikelen%2F394551_2026-12-28_03-02-40-162_f67d523d-149e-4e9f-8c03-40ee65664727.png?width=190",
+      "image": "https://web-fileserver.dirk.nl/artikelen%2F394551_2026-12-29_03-02-36-307_282fd5a9-1ae4-4415-bb3b-3c390e7ae0d3.png?width=190",
       "url": "https://www.dirk.nl/boodschappen/aardappelen-groente-fruit/groente/puntpaprika%20rood/41475",
       "deal": "Actieprijs",
       "validFrom": null,
@@ -205,7 +205,7 @@
       "cat": "Overig",
       "price": 3.99,
       "old": null,
-      "image": "https://web-fileserver.dirk.nl/artikelen%2F247739_2026-12-28_03-07-32-524_1cd17ea9-faa2-4930-b2ac-d78ade9b9607.png?width=190",
+      "image": "https://web-fileserver.dirk.nl/artikelen%2F247739_2026-12-29_03-07-26-105_5ae05b21-7835-4a1b-b0be-89906e8da6cf.png?width=190",
       "url": "https://www.dirk.nl/boodschappen/aardappelen-groente-fruit/fruit/1%20de%20beste%20blauwe%20bessen/51069",
       "deal": "Aanbieding, normale prijs niet vermeld",
       "validFrom": null,
@@ -220,7 +220,7 @@
       "cat": "Overig",
       "price": 1.99,
       "old": 2.29,
-      "image": "https://web-fileserver.dirk.nl/artikelen%2F248060_2026-12-28_03-02-02-929_159145d1-3771-4675-8bf7-378283455d3c.png?width=190",
+      "image": "https://web-fileserver.dirk.nl/artikelen%2F248060_2026-12-29_03-01-52-102_dae1b6ee-0d10-4e95-b80d-8e8ebdc18451.png?width=190",
       "url": "https://www.dirk.nl/boodschappen/aardappelen-groente-fruit/fruit/eat%20me%20avocado%20ready%20to%20eat/57949",
       "deal": "Actieprijs",
       "validFrom": null,
@@ -655,7 +655,7 @@
       "cat": "Overig",
       "price": 14.99,
       "old": 19.98,
-      "image": "https://web-fileserver.dirk.nl/artikelen%2F935340_2026-12-28_03-02-12-779_e7dad1e0-dcec-4d19-b323-40f2c76d2e4a.png?width=190",
+      "image": "https://web-fileserver.dirk.nl/artikelen%2F935340_2026-12-29_03-02-03-708_783eeb02-909c-4a3a-849b-8a86e2376bc8.png?width=190",
       "url": "https://www.dirk.nl/boodschappen/dranken-sap-koffie-thee/bier/jupiler%20pilsener/9610",
       "deal": "Actieprijs",
       "validFrom": null,
@@ -897,6 +897,21 @@
       "old": 5.35,
       "image": "https://web-fileserver.dirk.nl/offers%2F63c7fcf6-dcb4-4e4b-9e2b-6332feb4ac94.png?width=190",
       "url": "https://www.dirk.nl/boodschappen/huishoud-huisdieren/toilet-keukenpapier-tissues/nalys%20keukenpapier%20vochtvangers/53045",
+      "deal": "Actieprijs",
+      "validFrom": null,
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "https://www.dirk.nl/boodschappen/non-food/non-food/xxl%20geurkaars%20115%20x%2014cm/109977",
+      "name": "XXL geurkaars 11.5 x 14cm",
+      "brand": "",
+      "size": "750 gram",
+      "store": "Dirk",
+      "cat": "Overig",
+      "price": 3.49,
+      "old": 5.35,
+      "image": "https://web-fileserver.dirk.nl/offers%2F0f935553-5408-4fb9-9342-0fc6e1bfc081.png?width=190",
+      "url": "https://www.dirk.nl/boodschappen/non-food/non-food/xxl%20geurkaars%20115%20x%2014cm/109977",
       "deal": "Actieprijs",
       "validFrom": null,
       "validUntil": "2027-01-01"
@@ -1926,8 +1941,8 @@
     "Dirk": "https://www.dirk.nl/aanbiedingen"
   },
   "audit": {
-    "candidateCount": 128,
-    "recognizedCount": 128,
+    "candidateCount": 129,
+    "recognizedCount": 129,
     "unrecognizedCount": 0,
     "unlinkedCount": 67,
     "byCategory": {
@@ -1967,8 +1982,8 @@
         "unrecognized": 0
       },
       "Kind & drogisterij": {
-        "found": 3,
-        "recognized": 3,
+        "found": 4,
+        "recognized": 4,
         "unrecognized": 0
       },
       "Huishoud & huisdieren": {
@@ -1992,16 +2007,16 @@
     "unlinkedStillUnrecognizedCount": 0
   },
   "status": {
-    "Dirk": "61 productaanbiedingen + 67 aanbiedingen zonder productlink; einddatum 2027-01-01",
+    "Dirk": "62 productaanbiedingen + 67 aanbiedingen zonder productlink; einddatum 2027-01-01",
     "details": {
-      "https://www.dirk.nl/aanbiedingen": "61 productaanbiedingen + 67 aanbiedingen zonder productlink; einddatum 2027-01-01",
-      "https://www.dirk.nl/aanbiedingen/vanaf-woensdag": "Pagina gecontroleerd; toekomstige acties niet toegevoegd (18)",
+      "https://www.dirk.nl/aanbiedingen": "62 productaanbiedingen + 67 aanbiedingen zonder productlink; einddatum 2027-01-01",
+      "https://www.dirk.nl/aanbiedingen/vanaf-woensdag": "Pagina gecontroleerd; toekomstige acties niet toegevoegd (19)",
       "https://www.dirk.nl/aanbiedingen/vanaf-zondag": "Ophalen mislukt: HTTPError"
     }
   },
   "note": "Aanbiedingen zonder oude prijs hebben old=null. Geldigheid alleen indien herkenbaar op bronpagina; controleer prijzen bij Dirk.",
   "quality": {
-    "acceptedCount": 128,
+    "acceptedCount": 129,
     "rejectedCount": 0
   }
 }

@@ -1,14 +1,16 @@
 {
-  "checkedAt": "2027-01-01T09:41:41.469462+00:00",
+  "checkedAt": "2027-01-02T09:02:00.485764+00:00",
   "sourceAvailable": true,
-  "candidateCount": 126,
+  "candidateCount": 47,
   "previousPublishedCount": 126,
-  "rawOfferCount": 126,
-  "acceptedCount": 126,
+  "rawOfferCount": 47,
+  "acceptedCount": 47,
   "rejectedCount": 0,
   "rejected": [],
   "warnings": [],
-  "blocked": false,
-  "blockReasons": [],
-  "publication": "approved"
+  "blocked": true,
+  "blockReasons": [
+    "grote daling: 126 naar 47 aanbiedingen (>40%)"
+  ],
+  "publication": "blocked"
 }
